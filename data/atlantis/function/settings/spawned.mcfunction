@@ -1,0 +1,1 @@
+data modify storage atlantis:lobby structure_spawned set value 1b

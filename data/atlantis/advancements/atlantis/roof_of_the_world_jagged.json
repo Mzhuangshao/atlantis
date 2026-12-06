@@ -1,0 +1,55 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:snow_block"
+    },
+    "title": {
+      "translate": "世界屋脊"
+    },
+    "description": {
+      "translate": "登上露出水面的尖峭山峰"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "atlantis:atlantis/back_above_sea_level",
+  "criteria": {
+    "jagged_peaks": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "stepping_on": {
+                "position": {
+                  "y": {
+                    "min": 296,
+                    "max": 320
+                  }
+                },
+                "biome": "minecraft:jagged_peaks",
+                "dimension": "minecraft:overworld",
+                "block": {
+                  "blocks": [
+                    "minecraft:snow_block",
+                    "minecraft:stone"
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "jagged_peaks"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

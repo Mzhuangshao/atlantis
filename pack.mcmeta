@@ -1,0 +1,44 @@
+{
+  "pack": {
+    "pack_format": 15,
+    "supported_formats": [15, 999],
+    "description": [
+      {
+        "text": "水",
+        "color": "#B0A4E3"
+      },
+      {
+        "text": "寒",
+        "color": "#336699"
+      },
+      {
+        "text": "火",
+        "color": "#FF2D51"
+      },
+      {
+        "text": "暖",
+        "color": "#FFA400"
+      }
+    ]
+  },
+  "overlays": {
+    "entries": [
+      {
+        "formats": [48, 999],
+        "directory": "1_21"
+      },
+      {
+        "formats": [57, 999],
+        "directory": "1_21_2"
+      },
+      {
+        "formats": [59, 999],
+        "directory": "1_21_4"
+      },
+      {
+        "formats": [70, 999],
+        "directory": "1_21_5"
+      }
+    ]
+  }
+}

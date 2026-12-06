@@ -1,0 +1,14 @@
+{
+  "condition": "minecraft:entity_properties",
+  "entity": "this",
+  "predicate": {
+    "type": "minecraft:player",
+    "type_specific": {
+      "type": "player",
+      "gamemode": "survival",
+      "advancements": {
+        "atlantis:atlantis/below_sea_wandering": true
+      }
+    }
+  }
+}

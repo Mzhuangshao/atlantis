@@ -1,0 +1,56 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:packed_ice"
+    },
+    "title": {
+      "translate": "世界屋脊"
+    },
+    "description": {
+      "translate": "登上露出水面的冰封山峰"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "atlantis:atlantis/roof_of_the_world_jagged",
+  "criteria": {
+    "frozen_peaks": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "stepping_on": {
+                "position": {
+                  "y": {
+                    "min": 296,
+                    "max": 320
+                  }
+                },
+                "biome": "minecraft:frozen_peaks",
+                "dimension": "minecraft:overworld",
+                "block": {
+                  "blocks": [
+                    "minecraft:snow_block",
+                    "minecraft:ice",
+                    "minecraft:packed_ice"
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "frozen_peaks"
+    ]
+  ],
+  "sends_telemetry_event": false
+}
