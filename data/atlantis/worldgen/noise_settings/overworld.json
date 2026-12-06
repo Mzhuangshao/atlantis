@@ -196,70 +196,7 @@
         "type": "minecraft:beardifier"
       }
     },
-    "chunk_surface_level": {
-      "type": "minecraft:add",
-      "left": 0.1171875,
-      "right": {
-        "type": "minecraft:mul",
-        "left": {
-          "type": "minecraft:gradient",
-          "from_value": 0,
-          "to_value": 1,
-          "axis": "y",
-          "tiling": "clamp_to_edge",
-          "from_coordinate": -64,
-          "to_coordinate": -40
-        },
-        "right": {
-          "type": "minecraft:add",
-          "left": -0.1171875,
-          "right": {
-            "type": "minecraft:add",
-            "left": -0.078125,
-            "right": {
-              "type": "minecraft:mul",
-              "left": {
-                "type": "minecraft:gradient",
-                "from_value": 1,
-                "to_value": 0,
-                "axis": "y",
-                "tiling": "clamp_to_edge",
-                "from_coordinate": 304,
-                "to_coordinate": 320
-              },
-              "right": {
-                "type": "minecraft:add",
-                "left": 0.078125,
-                "right": {
-                  "type": "minecraft:clamp",
-                  "input": {
-                    "type": "minecraft:add",
-                    "left": -0.703125,
-                    "right": {
-                      "type": "minecraft:mul",
-                      "left": 4,
-                      "right": {
-                        "type": "minecraft:quarter_negative",
-                        "input": {
-                          "type": "minecraft:mul",
-                          "left": "minecraft:overworld/depth",
-                          "right": {
-                            "type": "minecraft:cache",
-                            "input": "minecraft:overworld/factor"
-                          }
-                        }
-                      }
-                    }
-                  },
-                  "min": -64,
-                  "max": 64
-                }
-              }
-            }
-          }
-        }
-      }
-    }
+    "chunk_surface_level": "atlantis:overworld/chunk_surface_level"
   },
   "aquifers": {
     "barrier": {
@@ -286,70 +223,7 @@
       "xz_scale": 1,
       "y_scale": 1
     },
-    "surface_level": {
-      "type": "minecraft:add",
-      "left": 0.1171875,
-      "right": {
-        "type": "minecraft:mul",
-        "left": {
-          "type": "minecraft:gradient",
-          "from_value": 0,
-          "to_value": 1,
-          "axis": "y",
-          "tiling": "clamp_to_edge",
-          "from_coordinate": -64,
-          "to_coordinate": -40
-        },
-        "right": {
-          "type": "minecraft:add",
-          "left": -0.1171875,
-          "right": {
-            "type": "minecraft:add",
-            "left": -0.078125,
-            "right": {
-              "type": "minecraft:mul",
-              "left": {
-                "type": "minecraft:gradient",
-                "from_value": 1,
-                "to_value": 0,
-                "axis": "y",
-                "tiling": "clamp_to_edge",
-                "from_coordinate": 304,
-                "to_coordinate": 320
-              },
-              "right": {
-                "type": "minecraft:add",
-                "left": 0.078125,
-                "right": {
-                  "type": "minecraft:clamp",
-                  "input": {
-                    "type": "minecraft:add",
-                    "left": -0.703125,
-                    "right": {
-                      "type": "minecraft:mul",
-                      "left": 4,
-                      "right": {
-                        "type": "minecraft:quarter_negative",
-                        "input": {
-                          "type": "minecraft:mul",
-                          "left": "minecraft:overworld/depth",
-                          "right": {
-                            "type": "minecraft:cache",
-                            "input": "minecraft:overworld/factor"
-                          }
-                        }
-                      }
-                    }
-                  },
-                  "min": -64,
-                  "max": 64
-                }
-              }
-            }
-          }
-        }
-      }
-    },
+    "surface_level": "atlantis:overworld/preliminary_surface_level",
     "exclusion": 0.0
   },
   "spawn_target": [
