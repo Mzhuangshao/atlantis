@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:tree",
+  "decorators": [
+    {
+      "type": "minecraft:beehive",
+      "probability": 0.002
+    }
+  ],
+  "foliage_placer": {
+    "type": "minecraft:fancy_foliage_placer",
+    "radius": 0,
+    "offset": 0,
+    "height": 0
+  },
+  "foliage_provider": {
+    "type": "minecraft:simple",
+    "state": "minecraft:water"
+  },
+  "ignore_vines": true,
+  "minimum_size": {
+    "type": "minecraft:two_layers_feature_size",
+    "limit": 0,
+    "lower_size": 0,
+    "min_clipped_height": 4,
+    "upper_size": 0
+  },
+  "trunk_placer": {
+    "type": "minecraft:fancy_trunk_placer",
+    "base_height": 3,
+    "height_rand_a": 11,
+    "height_rand_b": 0
+  },
+  "trunk_provider": {
+    "type": "minecraft:simple",
+    "state": {
+      "id": "minecraft:oak_log",
+      "properties": {
+        "axis": "y"
+      }
+    }
+  },
+  "below_trunk_provider": "minecraft:soil_beneath_tree"
+}

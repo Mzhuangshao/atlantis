@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:tree",
+  "ignore_vines": false,
+  "minimum_size": {
+    "type": "minecraft:two_layers_feature_size",
+    "limit": 1,
+    "lower_size": 0,
+    "upper_size": 1
+  },
+  "trunk_provider": {
+    "type": "minecraft:simple",
+    "state": {
+      "id": "minecraft:oak_log",
+      "properties": {
+        "axis": "y"
+      }
+    }
+  },
+  "foliage_provider": {
+    "type": "minecraft:simple",
+    "state": "minecraft:water"
+  },
+  "trunk_placer": {
+    "type": "minecraft:straight_trunk_placer",
+    "base_height": 5,
+    "height_rand_a": 3,
+    "height_rand_b": 0
+  },
+  "foliage_placer": {
+    "type": "minecraft:blob_foliage_placer",
+    "radius": 0,
+    "offset": 0,
+    "height": 0
+  },
+  "decorators": [],
+  "below_trunk_provider": "minecraft:soil_beneath_tree"
+}

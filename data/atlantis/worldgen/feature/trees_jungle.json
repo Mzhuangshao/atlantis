@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:random_selector",
+  "default": "atlantis:jungle_tree",
+  "features": [
+    {
+      "chance": 0.1,
+      "feature": "atlantis:fancy_oak_checked"
+    },
+    {
+      "chance": 0.7,
+      "feature": "atlantis:jungle_bush"
+    },
+    {
+      "chance": 0.33333334,
+      "feature": "atlantis:mega_jungle_tree_checked"
+    }
+  ]
+}

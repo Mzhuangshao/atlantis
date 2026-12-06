@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "minecraft:weighted",
+    "entries": [
+      {
+        "weight": 25,
+        "data": {
+          "id": "minecraft:pale_moss_carpet",
+          "properties": {
+            "bottom": "true",
+            "east": "none",
+            "north": "none",
+            "south": "none",
+            "west": "none"
+          }
+        }
+      },
+      {
+        "weight": 25,
+        "data": "minecraft:short_grass"
+      },
+      {
+        "weight": 10,
+        "data": {
+          "id": "minecraft:tall_grass",
+          "properties": {
+            "half": "lower"
+          }
+        }
+      }
+    ]
+  }
+}

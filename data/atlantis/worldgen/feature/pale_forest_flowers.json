@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "minecraft:simple",
+    "state": "minecraft:closed_eyeblossom"
+  },
+  "schedule_tick": true
+}

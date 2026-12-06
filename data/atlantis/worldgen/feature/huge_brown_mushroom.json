@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:huge_brown_mushroom",
+  "cap_provider": {
+    "type": "minecraft:simple",
+    "state": {
+      "id": "minecraft:brown_mushroom_block",
+      "properties": {
+        "down": "false",
+        "east": "true",
+        "north": "true",
+        "south": "true",
+        "up": "true",
+        "west": "true"
+      }
+    }
+  },
+  "foliage_radius": 3,
+  "stem_provider": {
+    "type": "minecraft:simple",
+    "state": {
+      "id": "minecraft:mushroom_stem",
+      "properties": {
+        "down": "false",
+        "east": "true",
+        "north": "true",
+        "south": "true",
+        "up": "false",
+        "west": "true"
+      }
+    }
+  },
+  "can_place_on": {
+    "type": "minecraft:matching_block_tag",
+    "tag": "minecraft:huge_brown_mushroom_can_place_on"
+  }
+}

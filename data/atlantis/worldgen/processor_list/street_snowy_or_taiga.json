@@ -12,9 +12,7 @@
             "block": "minecraft:water",
             "predicate_type": "minecraft:block_match"
           },
-          "output_state": {
-            "Name": "minecraft:spruce_planks"
-          }
+          "output_state": "minecraft:spruce_planks"
         },
         {
           "input_predicate": {
@@ -25,9 +23,7 @@
             "block": "minecraft:ice",
             "predicate_type": "minecraft:block_match"
           },
-          "output_state": {
-            "Name": "minecraft:spruce_planks"
-          }
+          "output_state": "minecraft:spruce_planks"
         },
         {
           "input_predicate": {
@@ -38,9 +34,7 @@
           "location_predicate": {
             "predicate_type": "minecraft:always_true"
           },
-          "output_state": {
-            "Name": "minecraft:dirt"
-          }
+          "output_state": "minecraft:dirt"
         },
         {
           "input_predicate": {
@@ -52,8 +46,8 @@
             "predicate_type": "minecraft:block_match"
           },
           "output_state": {
-            "Name": "minecraft:water",
-            "Properties": {
+            "id": "minecraft:water",
+            "properties": {
               "level": "0"
             }
           }
@@ -68,8 +62,8 @@
             "predicate_type": "minecraft:block_match"
           },
           "output_state": {
-            "Name": "minecraft:water",
-            "Properties": {
+            "id": "minecraft:water",
+            "properties": {
               "level": "0"
             }
           }
@@ -83,8 +77,8 @@
             "predicate_type": "minecraft:always_true"
           },
           "output_state": {
-            "Name": "minecraft:water",
-            "Properties": {
+            "id": "minecraft:water",
+            "properties": {
               "level": "0"
             }
           }
@@ -99,8 +93,8 @@
             "probability": 0.5
           },
           "output_state": {
-            "Name": "minecraft:lantern",
-            "Properties": {
+            "id": "minecraft:lantern",
+            "properties": {
               "waterlogged": "true"
             }
           }
@@ -115,8 +109,8 @@
             "predicate_type": "minecraft:always_true"
           },
           "output_state": {
-            "Name": "minecraft:water",
-            "Properties": {
+            "id": "minecraft:water",
+            "properties": {
               "level": "0"
             }
           }
@@ -131,8 +125,8 @@
             "predicate_type": "minecraft:always_true"
           },
           "output_state": {
-            "Name": "minecraft:water",
-            "Properties": {
+            "id": "minecraft:water",
+            "properties": {
               "level": "0"
             }
           }
@@ -145,9 +139,7 @@
           "location_predicate": {
             "predicate_type": "minecraft:always_true"
           },
-          "output_state": {
-            "Name": "minecraft:dirt"
-          }
+          "output_state": "minecraft:dirt"
         },
         {
           "input_predicate": {
@@ -158,9 +150,7 @@
           "location_predicate": {
             "predicate_type": "minecraft:always_true"
           },
-          "output_state": {
-            "Name": "minecraft:coarse_dirt"
-          }
+          "output_state": "minecraft:coarse_dirt"
         },
         {
           "input_predicate": {
@@ -171,8 +161,8 @@
             "predicate_type": "minecraft:always_true"
           },
           "output_state": {
-            "Name": "minecraft:water",
-            "Properties": {
+            "id": "minecraft:water",
+            "properties": {
               "level": "0"
             }
           }

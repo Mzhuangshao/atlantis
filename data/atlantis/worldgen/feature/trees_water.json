@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:random_selector",
+  "default": "atlantis:oak_checked",
+  "features": [
+    {
+      "chance": 0.1,
+      "feature": "atlantis:fancy_oak_checked"
+    }
+  ]
+}

@@ -1,4 +1,11 @@
 {
-  "amplitudes": [0.55, 0.02, 1, 0.1],
-  "firstOctave": -2
+  "base_octave": -2,
+  "octave_count": 4,
+  "amplitude_modifiers": [
+    0.55,
+    0.02,
+    1,
+    0.1
+  ],
+  "normalize": "legacy"
 }

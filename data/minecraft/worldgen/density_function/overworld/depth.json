@@ -1,5 +1,5 @@
 {
   "type": "minecraft:add",
-  "argument1": "atlantis:overworld/warped_gradient",
-  "argument2": "minecraft:overworld/offset"
+  "left": "atlantis:overworld/warped_gradient",
+  "right": "minecraft:overworld/offset"
 }

@@ -12,9 +12,7 @@
             "block": "minecraft:suspicious_sand",
             "probability": 0.8
           },
-          "output_state": {
-            "Name": "minecraft:sand"
-          }
+          "output_state": "minecraft:sand"
         }
       ]
     }

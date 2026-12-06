@@ -4,7 +4,7 @@
       "element": {
         "element_type": "minecraft:legacy_single_pool_element",
         "location": "minecraft:village/desert/town_centers/desert_meeting_point_1",
-        "processors":"atlantis:underwater_village",
+        "processors": "atlantis:underwater_village",
         "projection": "rigid"
       },
       "weight": 98
@@ -13,7 +13,7 @@
       "element": {
         "element_type": "minecraft:legacy_single_pool_element",
         "location": "minecraft:village/desert/town_centers/desert_meeting_point_2",
-        "processors":"atlantis:underwater_village",
+        "processors": "atlantis:underwater_village",
         "projection": "rigid"
       },
       "weight": 98
@@ -22,7 +22,7 @@
       "element": {
         "element_type": "minecraft:legacy_single_pool_element",
         "location": "minecraft:village/desert/town_centers/desert_meeting_point_3",
-        "processors":"atlantis:underwater_village",
+        "processors": "atlantis:underwater_village",
         "projection": "rigid"
       },
       "weight": 49

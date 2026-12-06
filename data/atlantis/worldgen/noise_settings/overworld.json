@@ -1,25 +1,267 @@
 {
   "sea_level": 281,
   "disable_mob_generation": false,
-  "aquifers_enabled": true,
-  "ore_veins_enabled": true,
   "legacy_random_source": false,
-  "default_block": {
-    "Name": "minecraft:stone"
-  },
   "default_fluid": {
-    "Name": "minecraft:water",
-    "Properties": {
+    "id": "minecraft:water",
+    "properties": {
       "level": "0"
     }
   },
   "noise": {
     "min_y": -64,
-    "height": 384,
-    "size_horizontal": 1,
-    "size_vertical": 2
+    "height": 384
   },
   "noise_router": {
+    "continents": "minecraft:overworld/continents",
+    "erosion": "minecraft:overworld/erosion",
+    "depth": "minecraft:overworld/depth",
+    "ridges": "minecraft:overworld/ridges",
+    "temperature": {
+      "type": "minecraft:noise",
+      "noise": "minecraft:temperature",
+      "xz_scale": 0.25,
+      "y_scale": 0,
+      "shift_x": "minecraft:shift_x",
+      "shift_y": 0,
+      "shift_z": "minecraft:shift_z"
+    },
+    "vegetation": {
+      "type": "minecraft:noise",
+      "noise": "minecraft:vegetation",
+      "xz_scale": 0.25,
+      "y_scale": 0,
+      "shift_x": "minecraft:shift_x",
+      "shift_y": 0,
+      "shift_z": "minecraft:shift_z"
+    },
+    "final_density": {
+      "type": "minecraft:add",
+      "left": {
+        "type": "minecraft:min",
+        "left": {
+          "type": "minecraft:squeeze",
+          "input": {
+            "type": "minecraft:mul",
+            "left": 0.64,
+            "right": {
+              "type": "minecraft:upscale",
+              "input": {
+                "type": "minecraft:blend_density",
+                "input": {
+                  "type": "minecraft:add",
+                  "left": 0.1171875,
+                  "right": {
+                    "type": "minecraft:mul",
+                    "left": {
+                      "type": "minecraft:gradient",
+                      "from_value": 0,
+                      "to_value": 1,
+                      "axis": "y",
+                      "tiling": "clamp_to_edge",
+                      "from_coordinate": -64,
+                      "to_coordinate": -40
+                    },
+                    "right": {
+                      "type": "minecraft:add",
+                      "left": -0.1171875,
+                      "right": {
+                        "type": "minecraft:add",
+                        "left": -0.078125,
+                        "right": {
+                          "type": "minecraft:mul",
+                          "left": {
+                            "type": "minecraft:gradient",
+                            "from_value": 1,
+                            "to_value": 0,
+                            "axis": "y",
+                            "tiling": "clamp_to_edge",
+                            "from_coordinate": 304,
+                            "to_coordinate": 320
+                          },
+                          "right": {
+                            "type": "minecraft:add",
+                            "left": 0.078125,
+                            "right": {
+                              "type": "minecraft:range_choice",
+                              "input": "minecraft:overworld/sloped_cheese",
+                              "min_inclusive": -1000000,
+                              "max_exclusive": 1.5625,
+                              "when_in_range": {
+                                "type": "minecraft:min",
+                                "left": "minecraft:overworld/sloped_cheese",
+                                "right": {
+                                  "type": "minecraft:mul",
+                                  "left": 5,
+                                  "right": "minecraft:overworld/caves/entrances"
+                                }
+                              },
+                              "when_out_of_range": {
+                                "type": "minecraft:max",
+                                "left": {
+                                  "type": "minecraft:min",
+                                  "left": {
+                                    "type": "minecraft:min",
+                                    "left": {
+                                      "type": "minecraft:add",
+                                      "left": {
+                                        "type": "minecraft:mul",
+                                        "left": 4,
+                                        "right": {
+                                          "type": "minecraft:square",
+                                          "input": {
+                                            "type": "minecraft:noise",
+                                            "noise": "minecraft:cave_layer",
+                                            "xz_scale": 1,
+                                            "y_scale": 8
+                                          }
+                                        }
+                                      },
+                                      "right": {
+                                        "type": "minecraft:add",
+                                        "left": {
+                                          "type": "minecraft:clamp",
+                                          "input": {
+                                            "type": "minecraft:add",
+                                            "left": 0.27,
+                                            "right": {
+                                              "type": "minecraft:noise",
+                                              "noise": "minecraft:cave_cheese",
+                                              "xz_scale": 1,
+                                              "y_scale": 0.6666666666666666
+                                            }
+                                          },
+                                          "min": -1,
+                                          "max": 1
+                                        },
+                                        "right": {
+                                          "type": "minecraft:clamp",
+                                          "input": {
+                                            "type": "minecraft:add",
+                                            "left": 1.5,
+                                            "right": {
+                                              "type": "minecraft:mul",
+                                              "left": -0.64,
+                                              "right": "minecraft:overworld/sloped_cheese"
+                                            }
+                                          },
+                                          "min": 0,
+                                          "max": 0.5
+                                        }
+                                      }
+                                    },
+                                    "right": "minecraft:overworld/caves/entrances"
+                                  },
+                                  "right": {
+                                    "type": "minecraft:add",
+                                    "left": "minecraft:overworld/caves/spaghetti_2d",
+                                    "right": "minecraft:overworld/caves/spaghetti_roughness_function"
+                                  }
+                                },
+                                "right": {
+                                  "type": "minecraft:range_choice",
+                                  "input": "minecraft:overworld/caves/pillars",
+                                  "min_inclusive": -1000000,
+                                  "max_exclusive": 0.03,
+                                  "when_in_range": -1000000,
+                                  "when_out_of_range": "minecraft:overworld/caves/pillars"
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "x": {
+                "cell_size": 1,
+                "mode": "interpolate_linear"
+              },
+              "y": {
+                "cell_size": 2,
+                "mode": "interpolate_linear"
+              },
+              "z": {
+                "cell_size": 1,
+                "mode": "interpolate_linear"
+              }
+            }
+          }
+        },
+        "right": "minecraft:overworld/caves/noodle"
+      },
+      "right": {
+        "type": "minecraft:beardifier"
+      }
+    },
+    "chunk_surface_level": {
+      "type": "minecraft:add",
+      "left": 0.1171875,
+      "right": {
+        "type": "minecraft:mul",
+        "left": {
+          "type": "minecraft:gradient",
+          "from_value": 0,
+          "to_value": 1,
+          "axis": "y",
+          "tiling": "clamp_to_edge",
+          "from_coordinate": -64,
+          "to_coordinate": -40
+        },
+        "right": {
+          "type": "minecraft:add",
+          "left": -0.1171875,
+          "right": {
+            "type": "minecraft:add",
+            "left": -0.078125,
+            "right": {
+              "type": "minecraft:mul",
+              "left": {
+                "type": "minecraft:gradient",
+                "from_value": 1,
+                "to_value": 0,
+                "axis": "y",
+                "tiling": "clamp_to_edge",
+                "from_coordinate": 304,
+                "to_coordinate": 320
+              },
+              "right": {
+                "type": "minecraft:add",
+                "left": 0.078125,
+                "right": {
+                  "type": "minecraft:clamp",
+                  "input": {
+                    "type": "minecraft:add",
+                    "left": -0.703125,
+                    "right": {
+                      "type": "minecraft:mul",
+                      "left": 4,
+                      "right": {
+                        "type": "minecraft:quarter_negative",
+                        "input": {
+                          "type": "minecraft:mul",
+                          "left": "minecraft:overworld/depth",
+                          "right": {
+                            "type": "minecraft:cache",
+                            "input": "minecraft:overworld/factor"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "min": -64,
+                  "max": 64
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "aquifers": {
     "barrier": {
       "type": "minecraft:noise",
       "noise": "minecraft:aquifer_barrier",
@@ -44,74 +286,56 @@
       "xz_scale": 1,
       "y_scale": 1
     },
-    "temperature": {
-      "type": "minecraft:shifted_noise",
-      "noise": "minecraft:temperature",
-      "xz_scale": 0.25,
-      "y_scale": 0,
-      "shift_x": "minecraft:shift_x",
-      "shift_y": 0,
-      "shift_z": "minecraft:shift_z"
-    },
-    "vegetation": {
-      "type": "minecraft:shifted_noise",
-      "noise": "minecraft:vegetation",
-      "xz_scale": 0.25,
-      "y_scale": 0,
-      "shift_x": "minecraft:shift_x",
-      "shift_y": 0,
-      "shift_z": "minecraft:shift_z"
-    },
-    "continents": "minecraft:overworld/continents",
-    "erosion": "minecraft:overworld/erosion",
-    "depth": "minecraft:overworld/depth",
-    "ridges": "minecraft:overworld/ridges",
-    "initial_density_without_jaggedness": {
+    "surface_level": {
       "type": "minecraft:add",
-      "argument1": 0.1171875,
-      "argument2": {
+      "left": 0.1171875,
+      "right": {
         "type": "minecraft:mul",
-        "argument1": {
-          "type": "minecraft:y_clamped_gradient",
-          "from_y": -64,
-          "to_y": -40,
+        "left": {
+          "type": "minecraft:gradient",
           "from_value": 0,
-          "to_value": 1
+          "to_value": 1,
+          "axis": "y",
+          "tiling": "clamp_to_edge",
+          "from_coordinate": -64,
+          "to_coordinate": -40
         },
-        "argument2": {
+        "right": {
           "type": "minecraft:add",
-          "argument1": -0.1171875,
-          "argument2": {
+          "left": -0.1171875,
+          "right": {
             "type": "minecraft:add",
-            "argument1": -0.078125,
-            "argument2": {
+            "left": -0.078125,
+            "right": {
               "type": "minecraft:mul",
-              "argument1": {
-                "type": "minecraft:y_clamped_gradient",
-                "from_y": 304,
-                "to_y": 320,
+              "left": {
+                "type": "minecraft:gradient",
                 "from_value": 1,
-                "to_value": 0
+                "to_value": 0,
+                "axis": "y",
+                "tiling": "clamp_to_edge",
+                "from_coordinate": 304,
+                "to_coordinate": 320
               },
-              "argument2": {
+              "right": {
                 "type": "minecraft:add",
-                "argument1": 0.078125,
-                "argument2": {
+                "left": 0.078125,
+                "right": {
                   "type": "minecraft:clamp",
                   "input": {
                     "type": "minecraft:add",
-                    "argument1": -0.703125,
-                    "argument2": {
+                    "left": -0.703125,
+                    "right": {
                       "type": "minecraft:mul",
-                      "argument1": 4,
-                      "argument2": {
+                      "left": 4,
+                      "right": {
                         "type": "minecraft:quarter_negative",
-                        "argument": {
+                        "input": {
                           "type": "minecraft:mul",
-                          "argument1": "minecraft:overworld/depth",
-                          "argument2": {
-                            "type": "minecraft:cache_2d",
-                            "argument": "minecraft:overworld/factor"
+                          "left": "minecraft:overworld/depth",
+                          "right": {
+                            "type": "minecraft:cache",
+                            "input": "minecraft:overworld/factor"
                           }
                         }
                       }
@@ -126,234 +350,63 @@
         }
       }
     },
-    "final_density": {
-      "type": "minecraft:min",
-      "argument1": {
-        "type": "minecraft:squeeze",
-        "argument": {
-          "type": "minecraft:mul",
-          "argument1": 0.64,
-          "argument2": {
-            "type": "minecraft:interpolated",
-            "argument": {
-              "type": "minecraft:blend_density",
-              "argument": {
-                "type": "minecraft:add",
-                "argument1": 0.1171875,
-                "argument2": {
-                  "type": "minecraft:mul",
-                  "argument1": {
-                    "type": "minecraft:y_clamped_gradient",
-                    "from_y": -64,
-                    "to_y": -40,
-                    "from_value": 0,
-                    "to_value": 1
-                  },
-                  "argument2": {
-                    "type": "minecraft:add",
-                    "argument1": -0.1171875,
-                    "argument2": {
-                      "type": "minecraft:add",
-                      "argument1": -0.078125,
-                      "argument2": {
-                        "type": "minecraft:mul",
-                        "argument1": {
-                          "type": "minecraft:y_clamped_gradient",
-                          "from_y": 304,
-                          "to_y": 320,
-                          "from_value": 1,
-                          "to_value": 0
-                        },
-                        "argument2": {
-                          "type": "minecraft:add",
-                          "argument1": 0.078125,
-                          "argument2": {
-                            "type": "minecraft:range_choice",
-                            "input": "minecraft:overworld/sloped_cheese",
-                            "min_inclusive": -1000000,
-                            "max_exclusive": 1.5625,
-                            "when_in_range": {
-                              "type": "minecraft:min",
-                              "argument1": "minecraft:overworld/sloped_cheese",
-                              "argument2": {
-                                "type": "minecraft:mul",
-                                "argument1": 5,
-                                "argument2": "minecraft:overworld/caves/entrances"
-                              }
-                            },
-                            "when_out_of_range": {
-                              "type": "minecraft:max",
-                              "argument1": {
-                                "type": "minecraft:min",
-                                "argument1": {
-                                  "type": "minecraft:min",
-                                  "argument1": {
-                                    "type": "minecraft:add",
-                                    "argument1": {
-                                      "type": "minecraft:mul",
-                                      "argument1": 4,
-                                      "argument2": {
-                                        "type": "minecraft:square",
-                                        "argument": {
-                                          "type": "minecraft:noise",
-                                          "noise": "minecraft:cave_layer",
-                                          "xz_scale": 1,
-                                          "y_scale": 8
-                                        }
-                                      }
-                                    },
-                                    "argument2": {
-                                      "type": "minecraft:add",
-                                      "argument1": {
-                                        "type": "minecraft:clamp",
-                                        "input": {
-                                          "type": "minecraft:add",
-                                          "argument1": 0.27,
-                                          "argument2": {
-                                            "type": "minecraft:noise",
-                                            "noise": "minecraft:cave_cheese",
-                                            "xz_scale": 1,
-                                            "y_scale": 0.6666666666666666
-                                          }
-                                        },
-                                        "min": -1,
-                                        "max": 1
-                                      },
-                                      "argument2": {
-                                        "type": "minecraft:clamp",
-                                        "input": {
-                                          "type": "minecraft:add",
-                                          "argument1": 1.5,
-                                          "argument2": {
-                                            "type": "minecraft:mul",
-                                            "argument1": -0.64,
-                                            "argument2": "minecraft:overworld/sloped_cheese"
-                                          }
-                                        },
-                                        "min": 0,
-                                        "max": 0.5
-                                      }
-                                    }
-                                  },
-                                  "argument2": "minecraft:overworld/caves/entrances"
-                                },
-                                "argument2": {
-                                  "type": "minecraft:add",
-                                  "argument1": "minecraft:overworld/caves/spaghetti_2d",
-                                  "argument2": "minecraft:overworld/caves/spaghetti_roughness_function"
-                                }
-                              },
-                              "argument2": {
-                                "type": "minecraft:range_choice",
-                                "input": "minecraft:overworld/caves/pillars",
-                                "min_inclusive": -1000000,
-                                "max_exclusive": 0.03,
-                                "when_in_range": -1000000,
-                                "when_out_of_range": "minecraft:overworld/caves/pillars"
-                              }
-                            }
-                          }
-                        }
-                      }
-                    }
-                  }
-                }
-              }
-            }
-          }
-        }
-      },
-      "argument2": "minecraft:overworld/caves/noodle"
-    },
-    "vein_toggle": {
-      "type": "minecraft:interpolated",
-      "argument": {
-        "type": "minecraft:range_choice",
-        "input": "minecraft:y",
-        "min_inclusive": -60,
-        "max_exclusive": 51,
-        "when_in_range": {
-          "type": "minecraft:noise",
-          "noise": "minecraft:ore_veininess",
-          "xz_scale": 1.5,
-          "y_scale": 1.5
-        },
-        "when_out_of_range": 0
-      }
-    },
-    "vein_ridged": {
-      "type": "minecraft:add",
-      "argument1": -0.07999999821186066,
-      "argument2": {
-        "type": "minecraft:max",
-        "argument1": {
-          "type": "minecraft:abs",
-          "argument": {
-            "type": "minecraft:interpolated",
-            "argument": {
-              "type": "minecraft:range_choice",
-              "input": "minecraft:y",
-              "min_inclusive": -60,
-              "max_exclusive": 51,
-              "when_in_range": {
-                "type": "minecraft:noise",
-                "noise": "minecraft:ore_vein_a",
-                "xz_scale": 4,
-                "y_scale": 4
-              },
-              "when_out_of_range": 0
-            }
-          }
-        },
-        "argument2": {
-          "type": "minecraft:abs",
-          "argument": {
-            "type": "minecraft:interpolated",
-            "argument": {
-              "type": "minecraft:range_choice",
-              "input": "minecraft:y",
-              "min_inclusive": -60,
-              "max_exclusive": 51,
-              "when_in_range": {
-                "type": "minecraft:noise",
-                "noise": "minecraft:ore_vein_b",
-                "xz_scale": 4,
-                "y_scale": 4
-              },
-              "when_out_of_range": 0
-            }
-          }
-        }
-      }
-    },
-    "vein_gap": {
-      "type": "minecraft:noise",
-      "noise": "minecraft:ore_gap",
-      "xz_scale": 1,
-      "y_scale": 1
-    }
+    "exclusion": 0.0
   },
   "spawn_target": [
     {
-      "continentalness": [-0.11, 1.0],
-      "depth": 0.0,
-      "erosion": [-1.0, 1.0],
-      "humidity": [-1.0, 1.0],
-      "offset": 0.0,
-      "temperature": [-1.0, 1.0],
-      "weirdness": [-1.0, -0.16]
+      "minecraft:overworld/continents": [
+        -0.11,
+        1.0
+      ],
+      "minecraft:overworld/erosion": [
+        -1.0,
+        1.0
+      ],
+      "minecraft:overworld/depth": [
+        0.0,
+        0.0
+      ],
+      "minecraft:overworld/temperature": [
+        -1.0,
+        1.0
+      ],
+      "minecraft:overworld/vegetation": [
+        -1.0,
+        1.0
+      ],
+      "minecraft:overworld/ridges": [
+        -1.0,
+        -0.16
+      ]
     },
     {
-      "continentalness": [-0.11, 1.0],
-      "depth": 0.0,
-      "erosion": [-1.0, 1.0],
-      "humidity": [-1.0, 1.0],
-      "offset": 0.0,
-      "temperature": [-1.0, 1.0],
-      "weirdness": [0.16, 1.0]
+      "minecraft:overworld/continents": [
+        -0.11,
+        1.0
+      ],
+      "minecraft:overworld/erosion": [
+        -1.0,
+        1.0
+      ],
+      "minecraft:overworld/depth": [
+        0.0,
+        0.0
+      ],
+      "minecraft:overworld/temperature": [
+        -1.0,
+        1.0
+      ],
+      "minecraft:overworld/vegetation": [
+        -1.0,
+        1.0
+      ],
+      "minecraft:overworld/ridges": [
+        0.16,
+        1.0
+      ]
     }
   ],
-  "surface_rule": {
+  "material_rule": {
     "type": "minecraft:sequence",
     "sequence": [
       {
@@ -370,9 +423,7 @@
         },
         "then_run": {
           "type": "minecraft:block",
-          "result_state": {
-            "Name": "minecraft:bedrock"
-          }
+          "result_state": "minecraft:bedrock"
         }
       },
       {
@@ -399,7 +450,9 @@
                     "type": "minecraft:condition",
                     "if_true": {
                       "type": "minecraft:biome",
-                      "biome_is": ["minecraft:wooded_badlands"]
+                      "biome_is": [
+                        "minecraft:wooded_badlands"
+                      ]
                     },
                     "then_run": {
                       "type": "minecraft:condition",
@@ -424,9 +477,7 @@
                             },
                             "then_run": {
                               "type": "minecraft:block",
-                              "result_state": {
-                                "Name": "minecraft:coarse_dirt"
-                              }
+                              "result_state": "minecraft:coarse_dirt"
                             }
                           },
                           {
@@ -439,9 +490,7 @@
                             },
                             "then_run": {
                               "type": "minecraft:block",
-                              "result_state": {
-                                "Name": "minecraft:coarse_dirt"
-                              }
+                              "result_state": "minecraft:coarse_dirt"
                             }
                           },
                           {
@@ -454,9 +503,7 @@
                             },
                             "then_run": {
                               "type": "minecraft:block",
-                              "result_state": {
-                                "Name": "minecraft:coarse_dirt"
-                              }
+                              "result_state": "minecraft:coarse_dirt"
                             }
                           },
                           {
@@ -464,9 +511,7 @@
                             "sequence": [
                               {
                                 "type": "minecraft:block",
-                                "result_state": {
-                                  "Name": "minecraft:dirt"
-                                }
+                                "result_state": "minecraft:dirt"
                               }
                             ]
                           }
@@ -478,7 +523,9 @@
                     "type": "minecraft:condition",
                     "if_true": {
                       "type": "minecraft:biome",
-                      "biome_is": ["minecraft:swamp"]
+                      "biome_is": [
+                        "minecraft:swamp"
+                      ]
                     },
                     "then_run": {
                       "type": "minecraft:condition",
@@ -509,13 +556,13 @@
                             "type": "minecraft:noise_threshold",
                             "noise": "minecraft:surface_swamp",
                             "min_threshold": 0,
-                            "max_threshold": 1.7976931348623157e308
+                            "max_threshold": 1.7976931348623157e+308
                           },
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:water",
-                              "Properties": {
+                              "id": "minecraft:water",
+                              "properties": {
                                 "level": "0"
                               }
                             }
@@ -528,7 +575,9 @@
                     "type": "minecraft:condition",
                     "if_true": {
                       "type": "minecraft:biome",
-                      "biome_is": ["minecraft:mangrove_swamp"]
+                      "biome_is": [
+                        "minecraft:mangrove_swamp"
+                      ]
                     },
                     "then_run": {
                       "type": "minecraft:condition",
@@ -559,13 +608,13 @@
                             "type": "minecraft:noise_threshold",
                             "noise": "minecraft:surface_swamp",
                             "min_threshold": 0,
-                            "max_threshold": 1.7976931348623157e308
+                            "max_threshold": 1.7976931348623157e+308
                           },
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:water",
-                              "Properties": {
+                              "id": "minecraft:water",
+                              "properties": {
                                 "level": "0"
                               }
                             }
@@ -614,9 +663,7 @@
                           },
                           "then_run": {
                             "type": "minecraft:block",
-                            "result_state": {
-                              "Name": "minecraft:orange_terracotta"
-                            }
+                            "result_state": "minecraft:orange_terracotta"
                           }
                         },
                         {
@@ -642,9 +689,7 @@
                                 },
                                 "then_run": {
                                   "type": "minecraft:block",
-                                  "result_state": {
-                                    "Name": "minecraft:terracotta"
-                                  }
+                                  "result_state": "minecraft:terracotta"
                                 }
                               },
                               {
@@ -657,9 +702,7 @@
                                 },
                                 "then_run": {
                                   "type": "minecraft:block",
-                                  "result_state": {
-                                    "Name": "minecraft:terracotta"
-                                  }
+                                  "result_state": "minecraft:terracotta"
                                 }
                               },
                               {
@@ -672,9 +715,7 @@
                                 },
                                 "then_run": {
                                   "type": "minecraft:block",
-                                  "result_state": {
-                                    "Name": "minecraft:terracotta"
-                                  }
+                                  "result_state": "minecraft:terracotta"
                                 }
                               },
                               {
@@ -697,16 +738,12 @@
                               },
                               "then_run": {
                                 "type": "minecraft:block",
-                                "result_state": {
-                                  "Name": "minecraft:red_sandstone"
-                                }
+                                "result_state": "minecraft:red_sandstone"
                               }
                             },
                             {
                               "type": "minecraft:block",
-                              "result_state": {
-                                "Name": "minecraft:red_sand"
-                              }
+                              "result_state": "minecraft:red_sand"
                             }
                           ]
                         },
@@ -720,16 +757,12 @@
                           },
                           "then_run": {
                             "type": "minecraft:block",
-                            "result_state": {
-                              "Name": "minecraft:orange_terracotta"
-                            }
+                            "result_state": "minecraft:orange_terracotta"
                           }
                         },
                         {
                           "type": "minecraft:block",
-                          "result_state": {
-                            "Name": "minecraft:white_terracotta"
-                          }
+                          "result_state": "minecraft:white_terracotta"
                         },
                         {
                           "type": "minecraft:sequence",
@@ -745,16 +778,12 @@
                               },
                               "then_run": {
                                 "type": "minecraft:block",
-                                "result_state": {
-                                  "Name": "minecraft:stone"
-                                }
+                                "result_state": "minecraft:stone"
                               }
                             },
                             {
                               "type": "minecraft:block",
-                              "result_state": {
-                                "Name": "minecraft:gravel"
-                              }
+                              "result_state": "minecraft:gravel"
                             }
                           ]
                         }
@@ -799,9 +828,7 @@
                             },
                             "then_run": {
                               "type": "minecraft:block",
-                              "result_state": {
-                                "Name": "minecraft:orange_terracotta"
-                              }
+                              "result_state": "minecraft:orange_terracotta"
                             }
                           }
                         },
@@ -822,9 +849,7 @@
                     },
                     "then_run": {
                       "type": "minecraft:block",
-                      "result_state": {
-                        "Name": "minecraft:white_terracotta"
-                      }
+                      "result_state": "minecraft:white_terracotta"
                     }
                   }
                 ]
@@ -877,9 +902,7 @@
                               },
                               "then_run": {
                                 "type": "minecraft:block",
-                                "result_state": {
-                                  "Name": "minecraft:air"
-                                }
+                                "result_state": "minecraft:air"
                               }
                             },
                             {
@@ -889,16 +912,14 @@
                               },
                               "then_run": {
                                 "type": "minecraft:block",
-                                "result_state": {
-                                  "Name": "minecraft:ice"
-                                }
+                                "result_state": "minecraft:ice"
                               }
                             },
                             {
                               "type": "minecraft:block",
                               "result_state": {
-                                "Name": "minecraft:water",
-                                "Properties": {
+                                "id": "minecraft:water",
+                                "properties": {
                                   "level": "0"
                                 }
                               }
@@ -914,7 +935,9 @@
                           "type": "minecraft:condition",
                           "if_true": {
                             "type": "minecraft:biome",
-                            "biome_is": ["minecraft:frozen_peaks"]
+                            "biome_is": [
+                              "minecraft:frozen_peaks"
+                            ]
                           },
                           "then_run": {
                             "type": "minecraft:sequence",
@@ -926,9 +949,7 @@
                                 },
                                 "then_run": {
                                   "type": "minecraft:block",
-                                  "result_state": {
-                                    "Name": "minecraft:packed_ice"
-                                  }
+                                  "result_state": "minecraft:packed_ice"
                                 }
                               },
                               {
@@ -941,9 +962,7 @@
                                 },
                                 "then_run": {
                                   "type": "minecraft:block",
-                                  "result_state": {
-                                    "Name": "minecraft:packed_ice"
-                                  }
+                                  "result_state": "minecraft:packed_ice"
                                 }
                               },
                               {
@@ -956,16 +975,12 @@
                                 },
                                 "then_run": {
                                   "type": "minecraft:block",
-                                  "result_state": {
-                                    "Name": "minecraft:ice"
-                                  }
+                                  "result_state": "minecraft:ice"
                                 }
                               },
                               {
                                 "type": "minecraft:block",
-                                "result_state": {
-                                  "Name": "minecraft:snow_block"
-                                }
+                                "result_state": "minecraft:snow_block"
                               }
                             ]
                           }
@@ -974,7 +989,9 @@
                           "type": "minecraft:condition",
                           "if_true": {
                             "type": "minecraft:biome",
-                            "biome_is": ["minecraft:snowy_slopes"]
+                            "biome_is": [
+                              "minecraft:snowy_slopes"
+                            ]
                           },
                           "then_run": {
                             "type": "minecraft:sequence",
@@ -986,9 +1003,7 @@
                                 },
                                 "then_run": {
                                   "type": "minecraft:block",
-                                  "result_state": {
-                                    "Name": "minecraft:stone"
-                                  }
+                                  "result_state": "minecraft:stone"
                                 }
                               },
                               {
@@ -1001,16 +1016,12 @@
                                 },
                                 "then_run": {
                                   "type": "minecraft:block",
-                                  "result_state": {
-                                    "Name": "minecraft:powder_snow"
-                                  }
+                                  "result_state": "minecraft:powder_snow"
                                 }
                               },
                               {
                                 "type": "minecraft:block",
-                                "result_state": {
-                                  "Name": "minecraft:snow_block"
-                                }
+                                "result_state": "minecraft:snow_block"
                               }
                             ]
                           }
@@ -1019,7 +1030,9 @@
                           "type": "minecraft:condition",
                           "if_true": {
                             "type": "minecraft:biome",
-                            "biome_is": ["minecraft:jagged_peaks"]
+                            "biome_is": [
+                              "minecraft:jagged_peaks"
+                            ]
                           },
                           "then_run": {
                             "type": "minecraft:sequence",
@@ -1031,16 +1044,12 @@
                                 },
                                 "then_run": {
                                   "type": "minecraft:block",
-                                  "result_state": {
-                                    "Name": "minecraft:stone"
-                                  }
+                                  "result_state": "minecraft:stone"
                                 }
                               },
                               {
                                 "type": "minecraft:block",
-                                "result_state": {
-                                  "Name": "minecraft:snow_block"
-                                }
+                                "result_state": "minecraft:snow_block"
                               }
                             ]
                           }
@@ -1049,7 +1058,9 @@
                           "type": "minecraft:condition",
                           "if_true": {
                             "type": "minecraft:biome",
-                            "biome_is": ["minecraft:grove"]
+                            "biome_is": [
+                              "minecraft:grove"
+                            ]
                           },
                           "then_run": {
                             "type": "minecraft:sequence",
@@ -1072,17 +1083,13 @@
                                   },
                                   "then_run": {
                                     "type": "minecraft:block",
-                                    "result_state": {
-                                      "Name": "minecraft:powder_snow"
-                                    }
+                                    "result_state": "minecraft:powder_snow"
                                   }
                                 }
                               },
                               {
                                 "type": "minecraft:block",
-                                "result_state": {
-                                  "Name": "minecraft:snow_block"
-                                }
+                                "result_state": "minecraft:snow_block"
                               }
                             ]
                           }
@@ -1094,7 +1101,9 @@
                               "type": "minecraft:condition",
                               "if_true": {
                                 "type": "minecraft:biome",
-                                "biome_is": ["minecraft:stony_peaks"]
+                                "biome_is": [
+                                  "minecraft:stony_peaks"
+                                ]
                               },
                               "then_run": {
                                 "type": "minecraft:sequence",
@@ -1109,16 +1118,12 @@
                                     },
                                     "then_run": {
                                       "type": "minecraft:block",
-                                      "result_state": {
-                                        "Name": "minecraft:calcite"
-                                      }
+                                      "result_state": "minecraft:calcite"
                                     }
                                   },
                                   {
                                     "type": "minecraft:block",
-                                    "result_state": {
-                                      "Name": "minecraft:stone"
-                                    }
+                                    "result_state": "minecraft:stone"
                                   }
                                 ]
                               }
@@ -1127,7 +1132,9 @@
                               "type": "minecraft:condition",
                               "if_true": {
                                 "type": "minecraft:biome",
-                                "biome_is": ["minecraft:stony_shore"]
+                                "biome_is": [
+                                  "minecraft:stony_shore"
+                                ]
                               },
                               "then_run": {
                                 "type": "minecraft:sequence",
@@ -1154,25 +1161,19 @@
                                           },
                                           "then_run": {
                                             "type": "minecraft:block",
-                                            "result_state": {
-                                              "Name": "minecraft:stone"
-                                            }
+                                            "result_state": "minecraft:stone"
                                           }
                                         },
                                         {
                                           "type": "minecraft:block",
-                                          "result_state": {
-                                            "Name": "minecraft:gravel"
-                                          }
+                                          "result_state": "minecraft:gravel"
                                         }
                                       ]
                                     }
                                   },
                                   {
                                     "type": "minecraft:block",
-                                    "result_state": {
-                                      "Name": "minecraft:stone"
-                                    }
+                                    "result_state": "minecraft:stone"
                                   }
                                 ]
                               }
@@ -1181,7 +1182,9 @@
                               "type": "minecraft:condition",
                               "if_true": {
                                 "type": "minecraft:biome",
-                                "biome_is": ["minecraft:windswept_hills"]
+                                "biome_is": [
+                                  "minecraft:windswept_hills"
+                                ]
                               },
                               "then_run": {
                                 "type": "minecraft:condition",
@@ -1189,13 +1192,11 @@
                                   "type": "minecraft:noise_threshold",
                                   "noise": "minecraft:surface",
                                   "min_threshold": 0.12121212121212122,
-                                  "max_threshold": 1.7976931348623157e308
+                                  "max_threshold": 1.7976931348623157e+308
                                 },
                                 "then_run": {
                                   "type": "minecraft:block",
-                                  "result_state": {
-                                    "Name": "minecraft:stone"
-                                  }
+                                  "result_state": "minecraft:stone"
                                 }
                               }
                             },
@@ -1223,16 +1224,12 @@
                                     },
                                     "then_run": {
                                       "type": "minecraft:block",
-                                      "result_state": {
-                                        "Name": "minecraft:sandstone"
-                                      }
+                                      "result_state": "minecraft:sandstone"
                                     }
                                   },
                                   {
                                     "type": "minecraft:block",
-                                    "result_state": {
-                                      "Name": "minecraft:sand"
-                                    }
+                                    "result_state": "minecraft:sand"
                                   }
                                 ]
                               }
@@ -1241,7 +1238,9 @@
                               "type": "minecraft:condition",
                               "if_true": {
                                 "type": "minecraft:biome",
-                                "biome_is": ["minecraft:desert"]
+                                "biome_is": [
+                                  "minecraft:desert"
+                                ]
                               },
                               "then_run": {
                                 "type": "minecraft:sequence",
@@ -1257,16 +1256,12 @@
                                     },
                                     "then_run": {
                                       "type": "minecraft:block",
-                                      "result_state": {
-                                        "Name": "minecraft:sandstone"
-                                      }
+                                      "result_state": "minecraft:sandstone"
                                     }
                                   },
                                   {
                                     "type": "minecraft:block",
-                                    "result_state": {
-                                      "Name": "minecraft:sand"
-                                    }
+                                    "result_state": "minecraft:sand"
                                   }
                                 ]
                               }
@@ -1275,13 +1270,13 @@
                               "type": "minecraft:condition",
                               "if_true": {
                                 "type": "minecraft:biome",
-                                "biome_is": ["minecraft:dripstone_caves"]
+                                "biome_is": [
+                                  "minecraft:dripstone_caves"
+                                ]
                               },
                               "then_run": {
                                 "type": "minecraft:block",
-                                "result_state": {
-                                  "Name": "minecraft:stone"
-                                }
+                                "result_state": "minecraft:stone"
                               }
                             }
                           ]
@@ -1290,7 +1285,9 @@
                           "type": "minecraft:condition",
                           "if_true": {
                             "type": "minecraft:biome",
-                            "biome_is": ["minecraft:windswept_savanna"]
+                            "biome_is": [
+                              "minecraft:windswept_savanna"
+                            ]
                           },
                           "then_run": {
                             "type": "minecraft:sequence",
@@ -1301,13 +1298,11 @@
                                   "type": "minecraft:noise_threshold",
                                   "noise": "minecraft:surface",
                                   "min_threshold": 0.21212121212121213,
-                                  "max_threshold": 1.7976931348623157e308
+                                  "max_threshold": 1.7976931348623157e+308
                                 },
                                 "then_run": {
                                   "type": "minecraft:block",
-                                  "result_state": {
-                                    "Name": "minecraft:stone"
-                                  }
+                                  "result_state": "minecraft:stone"
                                 }
                               },
                               {
@@ -1316,13 +1311,11 @@
                                   "type": "minecraft:noise_threshold",
                                   "noise": "minecraft:surface",
                                   "min_threshold": -0.06060606060606061,
-                                  "max_threshold": 1.7976931348623157e308
+                                  "max_threshold": 1.7976931348623157e+308
                                 },
                                 "then_run": {
                                   "type": "minecraft:block",
-                                  "result_state": {
-                                    "Name": "minecraft:coarse_dirt"
-                                  }
+                                  "result_state": "minecraft:coarse_dirt"
                                 }
                               }
                             ]
@@ -1332,7 +1325,9 @@
                           "type": "minecraft:condition",
                           "if_true": {
                             "type": "minecraft:biome",
-                            "biome_is": ["minecraft:windswept_gravelly_hills"]
+                            "biome_is": [
+                              "minecraft:windswept_gravelly_hills"
+                            ]
                           },
                           "then_run": {
                             "type": "minecraft:sequence",
@@ -1343,7 +1338,7 @@
                                   "type": "minecraft:noise_threshold",
                                   "noise": "minecraft:surface",
                                   "min_threshold": 0.24242424242424243,
-                                  "max_threshold": 1.7976931348623157e308
+                                  "max_threshold": 1.7976931348623157e+308
                                 },
                                 "then_run": {
                                   "type": "minecraft:sequence",
@@ -1359,16 +1354,12 @@
                                       },
                                       "then_run": {
                                         "type": "minecraft:block",
-                                        "result_state": {
-                                          "Name": "minecraft:stone"
-                                        }
+                                        "result_state": "minecraft:stone"
                                       }
                                     },
                                     {
                                       "type": "minecraft:block",
-                                      "result_state": {
-                                        "Name": "minecraft:gravel"
-                                      }
+                                      "result_state": "minecraft:gravel"
                                     }
                                   ]
                                 }
@@ -1379,13 +1370,11 @@
                                   "type": "minecraft:noise_threshold",
                                   "noise": "minecraft:surface",
                                   "min_threshold": 0.12121212121212122,
-                                  "max_threshold": 1.7976931348623157e308
+                                  "max_threshold": 1.7976931348623157e+308
                                 },
                                 "then_run": {
                                   "type": "minecraft:block",
-                                  "result_state": {
-                                    "Name": "minecraft:stone"
-                                  }
+                                  "result_state": "minecraft:stone"
                                 }
                               },
                               {
@@ -1394,13 +1383,11 @@
                                   "type": "minecraft:noise_threshold",
                                   "noise": "minecraft:surface",
                                   "min_threshold": -0.12121212121212122,
-                                  "max_threshold": 1.7976931348623157e308
+                                  "max_threshold": 1.7976931348623157e+308
                                 },
                                 "then_run": {
                                   "type": "minecraft:block",
-                                  "result_state": {
-                                    "Name": "minecraft:dirt"
-                                  }
+                                  "result_state": "minecraft:dirt"
                                 }
                               },
                               {
@@ -1417,16 +1404,12 @@
                                     },
                                     "then_run": {
                                       "type": "minecraft:block",
-                                      "result_state": {
-                                        "Name": "minecraft:stone"
-                                      }
+                                      "result_state": "minecraft:stone"
                                     }
                                   },
                                   {
                                     "type": "minecraft:block",
-                                    "result_state": {
-                                      "Name": "minecraft:gravel"
-                                    }
+                                    "result_state": "minecraft:gravel"
                                   }
                                 ]
                               }
@@ -1451,13 +1434,11 @@
                                   "type": "minecraft:noise_threshold",
                                   "noise": "minecraft:surface",
                                   "min_threshold": 0.21212121212121213,
-                                  "max_threshold": 1.7976931348623157e308
+                                  "max_threshold": 1.7976931348623157e+308
                                 },
                                 "then_run": {
                                   "type": "minecraft:block",
-                                  "result_state": {
-                                    "Name": "minecraft:coarse_dirt"
-                                  }
+                                  "result_state": "minecraft:coarse_dirt"
                                 }
                               },
                               {
@@ -1466,13 +1447,13 @@
                                   "type": "minecraft:noise_threshold",
                                   "noise": "minecraft:surface",
                                   "min_threshold": -0.11515151515151514,
-                                  "max_threshold": 1.7976931348623157e308
+                                  "max_threshold": 1.7976931348623157e+308
                                 },
                                 "then_run": {
                                   "type": "minecraft:block",
                                   "result_state": {
-                                    "Name": "minecraft:podzol",
-                                    "Properties": {
+                                    "id": "minecraft:podzol",
+                                    "properties": {
                                       "snowy": "false"
                                     }
                                   }
@@ -1493,35 +1474,35 @@
                           },
                           "then_run": {
                             "type": "minecraft:block",
-                            "result_state": {
-                              "Name": "minecraft:snow_block"
-                            }
+                            "result_state": "minecraft:snow_block"
                           }
                         },
                         {
                           "type": "minecraft:condition",
                           "if_true": {
                             "type": "minecraft:biome",
-                            "biome_is": ["minecraft:mangrove_swamp"]
+                            "biome_is": [
+                              "minecraft:mangrove_swamp"
+                            ]
                           },
                           "then_run": {
                             "type": "minecraft:block",
-                            "result_state": {
-                              "Name": "minecraft:mud"
-                            }
+                            "result_state": "minecraft:mud"
                           }
                         },
                         {
                           "type": "minecraft:condition",
                           "if_true": {
                             "type": "minecraft:biome",
-                            "biome_is": ["minecraft:mushroom_fields"]
+                            "biome_is": [
+                              "minecraft:mushroom_fields"
+                            ]
                           },
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:mycelium",
-                              "Properties": {
+                              "id": "minecraft:mycelium",
+                              "properties": {
                                 "snowy": "false"
                               }
                             }
@@ -1541,8 +1522,8 @@
                               "then_run": {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:grass_block",
-                                  "Properties": {
+                                  "id": "minecraft:grass_block",
+                                  "properties": {
                                     "snowy": "false"
                                   }
                                 }
@@ -1550,9 +1531,7 @@
                             },
                             {
                               "type": "minecraft:block",
-                              "result_state": {
-                                "Name": "minecraft:dirt"
-                              }
+                              "result_state": "minecraft:dirt"
                             }
                           ]
                         }
@@ -1599,8 +1578,8 @@
                         "then_run": {
                           "type": "minecraft:block",
                           "result_state": {
-                            "Name": "minecraft:water",
-                            "Properties": {
+                            "id": "minecraft:water",
+                            "properties": {
                               "level": "0"
                             }
                           }
@@ -1624,7 +1603,9 @@
                           "type": "minecraft:condition",
                           "if_true": {
                             "type": "minecraft:biome",
-                            "biome_is": ["minecraft:frozen_peaks"]
+                            "biome_is": [
+                              "minecraft:frozen_peaks"
+                            ]
                           },
                           "then_run": {
                             "type": "minecraft:sequence",
@@ -1636,9 +1617,7 @@
                                 },
                                 "then_run": {
                                   "type": "minecraft:block",
-                                  "result_state": {
-                                    "Name": "minecraft:packed_ice"
-                                  }
+                                  "result_state": "minecraft:packed_ice"
                                 }
                               },
                               {
@@ -1651,9 +1630,7 @@
                                 },
                                 "then_run": {
                                   "type": "minecraft:block",
-                                  "result_state": {
-                                    "Name": "minecraft:packed_ice"
-                                  }
+                                  "result_state": "minecraft:packed_ice"
                                 }
                               },
                               {
@@ -1666,16 +1643,12 @@
                                 },
                                 "then_run": {
                                   "type": "minecraft:block",
-                                  "result_state": {
-                                    "Name": "minecraft:ice"
-                                  }
+                                  "result_state": "minecraft:ice"
                                 }
                               },
                               {
                                 "type": "minecraft:block",
-                                "result_state": {
-                                  "Name": "minecraft:snow_block"
-                                }
+                                "result_state": "minecraft:snow_block"
                               }
                             ]
                           }
@@ -1684,7 +1657,9 @@
                           "type": "minecraft:condition",
                           "if_true": {
                             "type": "minecraft:biome",
-                            "biome_is": ["minecraft:snowy_slopes"]
+                            "biome_is": [
+                              "minecraft:snowy_slopes"
+                            ]
                           },
                           "then_run": {
                             "type": "minecraft:sequence",
@@ -1696,9 +1671,7 @@
                                 },
                                 "then_run": {
                                   "type": "minecraft:block",
-                                  "result_state": {
-                                    "Name": "minecraft:stone"
-                                  }
+                                  "result_state": "minecraft:stone"
                                 }
                               },
                               {
@@ -1719,17 +1692,13 @@
                                   },
                                   "then_run": {
                                     "type": "minecraft:block",
-                                    "result_state": {
-                                      "Name": "minecraft:powder_snow"
-                                    }
+                                    "result_state": "minecraft:powder_snow"
                                   }
                                 }
                               },
                               {
                                 "type": "minecraft:block",
-                                "result_state": {
-                                  "Name": "minecraft:snow_block"
-                                }
+                                "result_state": "minecraft:snow_block"
                               }
                             ]
                           }
@@ -1738,20 +1707,22 @@
                           "type": "minecraft:condition",
                           "if_true": {
                             "type": "minecraft:biome",
-                            "biome_is": ["minecraft:jagged_peaks"]
+                            "biome_is": [
+                              "minecraft:jagged_peaks"
+                            ]
                           },
                           "then_run": {
                             "type": "minecraft:block",
-                            "result_state": {
-                              "Name": "minecraft:stone"
-                            }
+                            "result_state": "minecraft:stone"
                           }
                         },
                         {
                           "type": "minecraft:condition",
                           "if_true": {
                             "type": "minecraft:biome",
-                            "biome_is": ["minecraft:grove"]
+                            "biome_is": [
+                              "minecraft:grove"
+                            ]
                           },
                           "then_run": {
                             "type": "minecraft:sequence",
@@ -1766,16 +1737,12 @@
                                 },
                                 "then_run": {
                                   "type": "minecraft:block",
-                                  "result_state": {
-                                    "Name": "minecraft:powder_snow"
-                                  }
+                                  "result_state": "minecraft:powder_snow"
                                 }
                               },
                               {
                                 "type": "minecraft:block",
-                                "result_state": {
-                                  "Name": "minecraft:dirt"
-                                }
+                                "result_state": "minecraft:dirt"
                               }
                             ]
                           }
@@ -1787,7 +1754,9 @@
                               "type": "minecraft:condition",
                               "if_true": {
                                 "type": "minecraft:biome",
-                                "biome_is": ["minecraft:stony_peaks"]
+                                "biome_is": [
+                                  "minecraft:stony_peaks"
+                                ]
                               },
                               "then_run": {
                                 "type": "minecraft:sequence",
@@ -1802,16 +1771,12 @@
                                     },
                                     "then_run": {
                                       "type": "minecraft:block",
-                                      "result_state": {
-                                        "Name": "minecraft:calcite"
-                                      }
+                                      "result_state": "minecraft:calcite"
                                     }
                                   },
                                   {
                                     "type": "minecraft:block",
-                                    "result_state": {
-                                      "Name": "minecraft:stone"
-                                    }
+                                    "result_state": "minecraft:stone"
                                   }
                                 ]
                               }
@@ -1820,7 +1785,9 @@
                               "type": "minecraft:condition",
                               "if_true": {
                                 "type": "minecraft:biome",
-                                "biome_is": ["minecraft:stony_shore"]
+                                "biome_is": [
+                                  "minecraft:stony_shore"
+                                ]
                               },
                               "then_run": {
                                 "type": "minecraft:sequence",
@@ -1847,25 +1814,19 @@
                                           },
                                           "then_run": {
                                             "type": "minecraft:block",
-                                            "result_state": {
-                                              "Name": "minecraft:stone"
-                                            }
+                                            "result_state": "minecraft:stone"
                                           }
                                         },
                                         {
                                           "type": "minecraft:block",
-                                          "result_state": {
-                                            "Name": "minecraft:gravel"
-                                          }
+                                          "result_state": "minecraft:gravel"
                                         }
                                       ]
                                     }
                                   },
                                   {
                                     "type": "minecraft:block",
-                                    "result_state": {
-                                      "Name": "minecraft:stone"
-                                    }
+                                    "result_state": "minecraft:stone"
                                   }
                                 ]
                               }
@@ -1874,7 +1835,9 @@
                               "type": "minecraft:condition",
                               "if_true": {
                                 "type": "minecraft:biome",
-                                "biome_is": ["minecraft:windswept_hills"]
+                                "biome_is": [
+                                  "minecraft:windswept_hills"
+                                ]
                               },
                               "then_run": {
                                 "type": "minecraft:condition",
@@ -1882,13 +1845,11 @@
                                   "type": "minecraft:noise_threshold",
                                   "noise": "minecraft:surface",
                                   "min_threshold": 0.12121212121212122,
-                                  "max_threshold": 1.7976931348623157e308
+                                  "max_threshold": 1.7976931348623157e+308
                                 },
                                 "then_run": {
                                   "type": "minecraft:block",
-                                  "result_state": {
-                                    "Name": "minecraft:stone"
-                                  }
+                                  "result_state": "minecraft:stone"
                                 }
                               }
                             },
@@ -1916,16 +1877,12 @@
                                     },
                                     "then_run": {
                                       "type": "minecraft:block",
-                                      "result_state": {
-                                        "Name": "minecraft:sandstone"
-                                      }
+                                      "result_state": "minecraft:sandstone"
                                     }
                                   },
                                   {
                                     "type": "minecraft:block",
-                                    "result_state": {
-                                      "Name": "minecraft:sand"
-                                    }
+                                    "result_state": "minecraft:sand"
                                   }
                                 ]
                               }
@@ -1934,7 +1891,9 @@
                               "type": "minecraft:condition",
                               "if_true": {
                                 "type": "minecraft:biome",
-                                "biome_is": ["minecraft:desert"]
+                                "biome_is": [
+                                  "minecraft:desert"
+                                ]
                               },
                               "then_run": {
                                 "type": "minecraft:sequence",
@@ -1950,16 +1909,12 @@
                                     },
                                     "then_run": {
                                       "type": "minecraft:block",
-                                      "result_state": {
-                                        "Name": "minecraft:sandstone"
-                                      }
+                                      "result_state": "minecraft:sandstone"
                                     }
                                   },
                                   {
                                     "type": "minecraft:block",
-                                    "result_state": {
-                                      "Name": "minecraft:sand"
-                                    }
+                                    "result_state": "minecraft:sand"
                                   }
                                 ]
                               }
@@ -1968,13 +1923,13 @@
                               "type": "minecraft:condition",
                               "if_true": {
                                 "type": "minecraft:biome",
-                                "biome_is": ["minecraft:dripstone_caves"]
+                                "biome_is": [
+                                  "minecraft:dripstone_caves"
+                                ]
                               },
                               "then_run": {
                                 "type": "minecraft:block",
-                                "result_state": {
-                                  "Name": "minecraft:stone"
-                                }
+                                "result_state": "minecraft:stone"
                               }
                             }
                           ]
@@ -1983,7 +1938,9 @@
                           "type": "minecraft:condition",
                           "if_true": {
                             "type": "minecraft:biome",
-                            "biome_is": ["minecraft:windswept_savanna"]
+                            "biome_is": [
+                              "minecraft:windswept_savanna"
+                            ]
                           },
                           "then_run": {
                             "type": "minecraft:condition",
@@ -1991,13 +1948,11 @@
                               "type": "minecraft:noise_threshold",
                               "noise": "minecraft:surface",
                               "min_threshold": 0.21212121212121213,
-                              "max_threshold": 1.7976931348623157e308
+                              "max_threshold": 1.7976931348623157e+308
                             },
                             "then_run": {
                               "type": "minecraft:block",
-                              "result_state": {
-                                "Name": "minecraft:stone"
-                              }
+                              "result_state": "minecraft:stone"
                             }
                           }
                         },
@@ -2005,7 +1960,9 @@
                           "type": "minecraft:condition",
                           "if_true": {
                             "type": "minecraft:biome",
-                            "biome_is": ["minecraft:windswept_gravelly_hills"]
+                            "biome_is": [
+                              "minecraft:windswept_gravelly_hills"
+                            ]
                           },
                           "then_run": {
                             "type": "minecraft:sequence",
@@ -2016,7 +1973,7 @@
                                   "type": "minecraft:noise_threshold",
                                   "noise": "minecraft:surface",
                                   "min_threshold": 0.24242424242424243,
-                                  "max_threshold": 1.7976931348623157e308
+                                  "max_threshold": 1.7976931348623157e+308
                                 },
                                 "then_run": {
                                   "type": "minecraft:sequence",
@@ -2032,16 +1989,12 @@
                                       },
                                       "then_run": {
                                         "type": "minecraft:block",
-                                        "result_state": {
-                                          "Name": "minecraft:stone"
-                                        }
+                                        "result_state": "minecraft:stone"
                                       }
                                     },
                                     {
                                       "type": "minecraft:block",
-                                      "result_state": {
-                                        "Name": "minecraft:gravel"
-                                      }
+                                      "result_state": "minecraft:gravel"
                                     }
                                   ]
                                 }
@@ -2052,13 +2005,11 @@
                                   "type": "minecraft:noise_threshold",
                                   "noise": "minecraft:surface",
                                   "min_threshold": 0.12121212121212122,
-                                  "max_threshold": 1.7976931348623157e308
+                                  "max_threshold": 1.7976931348623157e+308
                                 },
                                 "then_run": {
                                   "type": "minecraft:block",
-                                  "result_state": {
-                                    "Name": "minecraft:stone"
-                                  }
+                                  "result_state": "minecraft:stone"
                                 }
                               },
                               {
@@ -2067,13 +2018,11 @@
                                   "type": "minecraft:noise_threshold",
                                   "noise": "minecraft:surface",
                                   "min_threshold": -0.12121212121212122,
-                                  "max_threshold": 1.7976931348623157e308
+                                  "max_threshold": 1.7976931348623157e+308
                                 },
                                 "then_run": {
                                   "type": "minecraft:block",
-                                  "result_state": {
-                                    "Name": "minecraft:dirt"
-                                  }
+                                  "result_state": "minecraft:dirt"
                                 }
                               },
                               {
@@ -2090,16 +2039,12 @@
                                     },
                                     "then_run": {
                                       "type": "minecraft:block",
-                                      "result_state": {
-                                        "Name": "minecraft:stone"
-                                      }
+                                      "result_state": "minecraft:stone"
                                     }
                                   },
                                   {
                                     "type": "minecraft:block",
-                                    "result_state": {
-                                      "Name": "minecraft:gravel"
-                                    }
+                                    "result_state": "minecraft:gravel"
                                   }
                                 ]
                               }
@@ -2110,20 +2055,18 @@
                           "type": "minecraft:condition",
                           "if_true": {
                             "type": "minecraft:biome",
-                            "biome_is": ["minecraft:mangrove_swamp"]
+                            "biome_is": [
+                              "minecraft:mangrove_swamp"
+                            ]
                           },
                           "then_run": {
                             "type": "minecraft:block",
-                            "result_state": {
-                              "Name": "minecraft:mud"
-                            }
+                            "result_state": "minecraft:mud"
                           }
                         },
                         {
                           "type": "minecraft:block",
-                          "result_state": {
-                            "Name": "minecraft:dirt"
-                          }
+                          "result_state": "minecraft:dirt"
                         }
                       ]
                     }
@@ -2149,9 +2092,7 @@
                       },
                       "then_run": {
                         "type": "minecraft:block",
-                        "result_state": {
-                          "Name": "minecraft:sandstone"
-                        }
+                        "result_state": "minecraft:sandstone"
                       }
                     }
                   },
@@ -2159,7 +2100,9 @@
                     "type": "minecraft:condition",
                     "if_true": {
                       "type": "minecraft:biome",
-                      "biome_is": ["minecraft:desert"]
+                      "biome_is": [
+                        "minecraft:desert"
+                      ]
                     },
                     "then_run": {
                       "type": "minecraft:condition",
@@ -2172,9 +2115,7 @@
                       },
                       "then_run": {
                         "type": "minecraft:block",
-                        "result_state": {
-                          "Name": "minecraft:sandstone"
-                        }
+                        "result_state": "minecraft:sandstone"
                       }
                     }
                   }
@@ -2204,9 +2145,7 @@
                     },
                     "then_run": {
                       "type": "minecraft:block",
-                      "result_state": {
-                        "Name": "minecraft:stone"
-                      }
+                      "result_state": "minecraft:stone"
                     }
                   },
                   {
@@ -2233,16 +2172,12 @@
                           },
                           "then_run": {
                             "type": "minecraft:block",
-                            "result_state": {
-                              "Name": "minecraft:sandstone"
-                            }
+                            "result_state": "minecraft:sandstone"
                           }
                         },
                         {
                           "type": "minecraft:block",
-                          "result_state": {
-                            "Name": "minecraft:sand"
-                          }
+                          "result_state": "minecraft:sand"
                         }
                       ]
                     }
@@ -2261,16 +2196,12 @@
                         },
                         "then_run": {
                           "type": "minecraft:block",
-                          "result_state": {
-                            "Name": "minecraft:stone"
-                          }
+                          "result_state": "minecraft:stone"
                         }
                       },
                       {
                         "type": "minecraft:block",
-                        "result_state": {
-                          "Name": "minecraft:gravel"
-                        }
+                        "result_state": "minecraft:gravel"
                       }
                     ]
                   }
@@ -2295,8 +2226,8 @@
         "then_run": {
           "type": "minecraft:block",
           "result_state": {
-            "Name": "minecraft:deepslate",
-            "Properties": {
+            "id": "minecraft:deepslate",
+            "properties": {
               "axis": "y"
             }
           }

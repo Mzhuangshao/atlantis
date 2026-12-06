@@ -1,7 +1,7 @@
 {
   "type": "minecraft:add",
-  "argument1": "minecraft:overworld/factor",
-  "argument2": {
+  "left": "minecraft:overworld/factor",
+  "right": {
     "type": "minecraft:spline",
     "spline": {
       "coordinate": "minecraft:overworld/continents",
