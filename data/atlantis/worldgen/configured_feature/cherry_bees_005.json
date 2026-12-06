@@ -54,10 +54,8 @@
       },
       "branch_horizontal_length": {
         "type": "minecraft:uniform",
-        "value": {
-          "min_inclusive": 2,
-          "max_inclusive": 4
-        }
+        "min_inclusive": 2,
+        "max_inclusive": 4
       },
       "branch_start_offset_from_top": {
         "min_inclusive": -4,
@@ -65,14 +63,12 @@
       },
       "branch_end_offset_from_top": {
         "type": "minecraft:uniform",
-        "value": {
-          "min_inclusive": -1,
-          "max_inclusive": 0
-        }
+        "min_inclusive": -1,
+        "max_inclusive": 0
       }
     },
     "foliage_placer": {
-      "type": "minecraft:fancy_foliage_placer",
+      "type": "minecraft:blob_foliage_placer",
       "radius": 0,
       "offset": 0,
       "height": 0

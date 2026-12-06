@@ -6,22 +6,12 @@
     "PSP"
   ],
   "key": {
-    "S": {
-      "item": "minecraft:sponge"
-    },
+    "S": "minecraft:sponge",
     "P": [
-      {
-        "item": "minecraft:prismarine_crystals"
-      },
-      {
-        "item": "minecraft:prismarine_shard"
-      },
-      {
-        "item": "minecraft:nautilus_shell"
-      },
-      {
-        "item": "minecraft:gold_ingot"
-      }
+      "minecraft:prismarine_crystals",
+      "minecraft:prismarine_shard",
+      "minecraft:nautilus_shell",
+      "minecraft:gold_ingot"
     ]
   },
   "result": {

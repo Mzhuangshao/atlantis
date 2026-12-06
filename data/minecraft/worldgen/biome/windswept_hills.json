@@ -1,11 +1,9 @@
 {
-  "carvers": {
-    "air": [
+  "carvers": [
       "minecraft:cave",
       "minecraft:cave_extra_underground",
       "minecraft:canyon"
-    ]
-  },
+  ],
   "downfall": 0.3,
   "effects": {
     "fog_color": 12638463,
@@ -26,8 +24,6 @@
       "minecraft:lake_lava_surface"
     ],
     [
-      "minecraft:iceberg_packed",
-      "minecraft:iceberg_blue",
       "minecraft:amethyst_geode"
     ],
     [
@@ -81,8 +77,8 @@
       "minecraft:patch_grass_badlands",
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",
-      "minecraft:patch_sugar_cane",
-      "minecraft:patch_pumpkin"
+      "minecraft:patch_pumpkin",
+      "minecraft:patch_sugar_cane"
     ],
     [
       "minecraft:freeze_top_layer"

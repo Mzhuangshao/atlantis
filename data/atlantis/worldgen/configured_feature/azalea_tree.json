@@ -37,15 +37,13 @@
       "height_rand_b": 0,
       "bend_length": {
         "type": "minecraft:uniform",
-        "value": {
-          "min_inclusive": 1,
-          "max_inclusive": 2
-        }
+        "min_inclusive": 1,
+        "max_inclusive": 2
       },
       "min_height_for_leaves": 3
     },
     "foliage_placer": {
-      "type": "minecraft:fancy_foliage_placer",
+      "type": "minecraft:blob_foliage_placer",
       "radius": 0,
       "offset": 0,
       "height": 0

@@ -43,10 +43,17 @@
       },
       "trunk_offset_y": {
         "type": "minecraft:uniform",
-        "value": {
-          "min_inclusive": 1,
-          "max_inclusive": 3
-        }
+        "min_inclusive": 1,
+        "max_inclusive": 3
+      },
+      "above_root_placement": {
+        "above_root_provider": {
+          "type": "minecraft:simple_state_provider",
+          "state": {
+            "Name": "minecraft:moss_carpet"
+          }
+        },
+        "above_root_placement_chance": 0.5
       },
       "mangrove_root_placement": {
         "max_root_width": 8,
@@ -75,23 +82,19 @@
       "height_rand_b": 4,
       "extra_branch_steps": {
         "type": "minecraft:uniform",
-        "value": {
-          "min_inclusive": 1,
-          "max_inclusive": 4
-        }
+        "min_inclusive": 1,
+        "max_inclusive": 4
       },
       "extra_branch_length": {
         "type": "minecraft:uniform",
-        "value": {
-          "min_inclusive": 0,
-          "max_inclusive": 1
-        }
+        "min_inclusive": 0,
+        "max_inclusive": 1
       },
       "place_branch_per_log_probability": 0.5,
       "can_grow_through": "#minecraft:mangrove_logs_can_grow_through"
     },
     "foliage_placer": {
-      "type": "minecraft:fancy_foliage_placer",
+      "type": "minecraft:blob_foliage_placer",
       "radius": 0,
       "offset": 0,
       "height": 0
@@ -112,10 +115,8 @@
           "property": "age",
           "values": {
             "type": "minecraft:uniform",
-            "value": {
-              "min_inclusive": 0,
-              "max_inclusive": 4
-            }
+            "min_inclusive": 0,
+            "max_inclusive": 4
           },
           "source": {
             "type": "minecraft:simple_state_provider",
