@@ -14,11 +14,9 @@
               "entity": "this"
             }
           ],
-          "conditions": [
-            {
-              "condition": "minecraft:killed_by_player"
-            }
-          ]
+          "condition": {
+            "type": "minecraft:killed_by_player"
+          }
         }
       ]
     }

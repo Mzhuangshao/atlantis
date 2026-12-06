@@ -19,14 +19,12 @@
     "in_monument": {
       "trigger": "minecraft:location",
       "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:location_check",
-            "predicate": {
-              "structures": "minecraft:monument"
-            }
-          }
-        ]
+        "player": {
+          "predicate": {
+            "structures": "minecraft:monument"
+          },
+          "type": "minecraft:location_check"
+        }
       }
     }
   },

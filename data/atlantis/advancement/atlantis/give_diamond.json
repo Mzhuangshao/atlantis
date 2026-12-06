@@ -19,15 +19,13 @@
     "give_diamond_zombie": {
       "trigger": "minecraft:thrown_item_picked_up_by_entity",
       "conditions": {
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "type": "minecraft:zombie"
-            }
-          }
-        ],
+        "entity": {
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:zombie"
+          },
+          "type": "minecraft:entity_properties"
+        },
         "item": {
           "items": [
             "minecraft:diamond"
@@ -38,15 +36,13 @@
     "give_diamond_zombie_villager": {
       "trigger": "minecraft:thrown_item_picked_up_by_entity",
       "conditions": {
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "type": "minecraft:zombie_villager"
-            }
-          }
-        ],
+        "entity": {
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:zombie_villager"
+          },
+          "type": "minecraft:entity_properties"
+        },
         "item": {
           "items": [
             "minecraft:diamond"
@@ -57,15 +53,13 @@
     "give_diamond_zombified_piglin": {
       "trigger": "minecraft:thrown_item_picked_up_by_entity",
       "conditions": {
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "type": "minecraft:zombified_piglin"
-            }
-          }
-        ],
+        "entity": {
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:zombified_piglin"
+          },
+          "type": "minecraft:entity_properties"
+        },
         "item": {
           "items": [
             "minecraft:diamond"

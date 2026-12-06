@@ -19,31 +19,29 @@
     "frozen_peaks": {
       "trigger": "minecraft:location",
       "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "stepping_on": {
-                "position": {
-                  "y": {
-                    "min": 296,
-                    "max": 320
-                  }
-                },
-                "biomes": "minecraft:frozen_peaks",
-                "dimension": "minecraft:overworld",
-                "block": {
-                  "blocks": [
-                    "minecraft:snow_block",
-                    "minecraft:ice",
-                    "minecraft:packed_ice"
-                  ]
+        "player": {
+          "entity": "this",
+          "predicate": {
+            "minecraft:stepping_on": {
+              "position": {
+                "y": {
+                  "min": 296,
+                  "max": 320
                 }
+              },
+              "biomes": "minecraft:frozen_peaks",
+              "dimension": "minecraft:overworld",
+              "block": {
+                "blocks": [
+                  "minecraft:snow_block",
+                  "minecraft:ice",
+                  "minecraft:packed_ice"
+                ]
               }
             }
-          }
-        ]
+          },
+          "type": "minecraft:entity_properties"
+        }
       }
     }
   },

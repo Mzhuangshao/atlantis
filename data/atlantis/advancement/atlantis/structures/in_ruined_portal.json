@@ -19,23 +19,21 @@
     "ruined_portal": {
       "trigger": "minecraft:location",
       "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:location_check",
-            "predicate": {
-              "structures": [
-                "minecraft:ruined_portal",
-                "minecraft:ruined_portal_desert",
-                "minecraft:ruined_portal_jungle",
-                "minecraft:ruined_portal_mountain",
-                "minecraft:ruined_portal_nether",
-                "minecraft:ruined_portal_ocean",
-                "minecraft:ruined_portal_swamp"
-              ],
-              "dimension": "minecraft:overworld"
-            }
-          }
-        ]
+        "player": {
+          "predicate": {
+            "structures": [
+              "minecraft:ruined_portal",
+              "minecraft:ruined_portal_desert",
+              "minecraft:ruined_portal_jungle",
+              "minecraft:ruined_portal_mountain",
+              "minecraft:ruined_portal_nether",
+              "minecraft:ruined_portal_ocean",
+              "minecraft:ruined_portal_swamp"
+            ],
+            "dimension": "minecraft:overworld"
+          },
+          "type": "minecraft:location_check"
+        }
       }
     }
   }

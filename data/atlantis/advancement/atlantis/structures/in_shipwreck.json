@@ -19,17 +19,15 @@
     "in_shipwreck": {
       "trigger": "minecraft:location",
       "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:location_check",
-            "predicate": {
-              "structures": [
-                "minecraft:shipwreck",
-                "minecraft:shipwreck_beached"
-              ]
-            }
-          }
-        ]
+        "player": {
+          "predicate": {
+            "structures": [
+              "minecraft:shipwreck",
+              "minecraft:shipwreck_beached"
+            ]
+          },
+          "type": "minecraft:location_check"
+        }
       }
     }
   },

@@ -19,21 +19,19 @@
     "campfire": {
       "trigger": "minecraft:placed_block",
       "conditions": {
-        "location": [
-          {
-            "condition": "minecraft:location_check",
-            "predicate": {
-              "position": {
-                "y": {
-                  "max": 280
-                }
-              },
-              "block": {
-                "blocks": "#minecraft:campfires"
+        "location": {
+          "predicate": {
+            "position": {
+              "y": {
+                "max": 280
               }
+            },
+            "block": {
+              "blocks": "#minecraft:campfires"
             }
-          }
-        ]
+          },
+          "type": "minecraft:location_check"
+        }
       }
     }
   },

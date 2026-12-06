@@ -1,8 +1,7 @@
 {
-  "condition": "minecraft:entity_properties",
   "entity": "this",
   "predicate": {
-    "effects": {
+    "minecraft:effects": {
       "minecraft:conduit_power": {
         "amplifier": {
           "min": 0,
@@ -10,5 +9,6 @@
         }
       }
     }
-  }
+  },
+  "type": "minecraft:entity_properties"
 }

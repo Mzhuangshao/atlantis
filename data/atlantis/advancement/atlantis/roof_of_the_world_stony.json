@@ -19,30 +19,28 @@
     "stony_peaks": {
       "trigger": "minecraft:location",
       "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "stepping_on": {
-                "position": {
-                  "y": {
-                    "min": 296,
-                    "max": 320
-                  }
-                },
-                "biomes": "minecraft:stony_peaks",
-                "dimension": "minecraft:overworld",
-                "block": {
-                  "blocks": [
-                    "minecraft:stone",
-                    "minecraft:calcite"
-                  ]
+        "player": {
+          "entity": "this",
+          "predicate": {
+            "minecraft:stepping_on": {
+              "position": {
+                "y": {
+                  "min": 296,
+                  "max": 320
                 }
+              },
+              "biomes": "minecraft:stony_peaks",
+              "dimension": "minecraft:overworld",
+              "block": {
+                "blocks": [
+                  "minecraft:stone",
+                  "minecraft:calcite"
+                ]
               }
             }
-          }
-        ]
+          },
+          "type": "minecraft:entity_properties"
+        }
       }
     }
   },

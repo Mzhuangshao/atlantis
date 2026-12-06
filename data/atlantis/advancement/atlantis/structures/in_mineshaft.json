@@ -19,14 +19,12 @@
     "in_mineshaft": {
       "trigger": "minecraft:location",
       "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:location_check",
-            "predicate": {
-              "structures": "minecraft:mineshaft"
-            }
-          }
-        ]
+        "player": {
+          "predicate": {
+            "structures": "minecraft:mineshaft"
+          },
+          "type": "minecraft:location_check"
+        }
       }
     }
   },

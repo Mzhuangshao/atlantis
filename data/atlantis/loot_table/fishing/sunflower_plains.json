@@ -3,6 +3,7 @@
   "pools": [
     {
       "rolls": {
+        "type": "minecraft:uniform",
         "min": 3,
         "max": 6
       },
@@ -13,14 +14,15 @@
         },
         {
           "type": "minecraft:tag",
-          "name": "atlantis:flowers_in_sunflower_plains",
           "expand": true,
-          "weight": 8
+          "weight": 8,
+          "items": "#atlantis:flowers_in_sunflower_plains"
         }
       ]
     },
     {
       "rolls": {
+        "type": "minecraft:uniform",
         "min": 0,
         "max": 2
       },

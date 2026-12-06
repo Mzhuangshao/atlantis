@@ -1,19 +1,22 @@
-[
-  {
-    "condition": "minecraft:location_check",
-    "predicate": {
-      "block": {
-        "blocks": "#minecraft:air"
-      }
+{
+  "type": "minecraft:all_of",
+  "terms": [
+    {
+      "predicate": {
+        "block": {
+          "blocks": "#minecraft:air"
+        }
+      },
+      "type": "minecraft:location_check"
+    },
+    {
+      "offsetY": 1,
+      "predicate": {
+        "block": {
+          "blocks": "#minecraft:air"
+        }
+      },
+      "type": "minecraft:location_check"
     }
-  },
-  {
-    "condition": "minecraft:location_check",
-    "offsetY": 1,
-    "predicate": {
-      "block": {
-        "blocks": "#minecraft:air"
-      }
-    }
-  }
-]
+  ]
+}

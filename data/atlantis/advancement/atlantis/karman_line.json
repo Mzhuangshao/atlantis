@@ -19,30 +19,28 @@
     "karman_line": {
       "trigger": "minecraft:location",
       "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "location": {
-                "position": {
-                  "y": {
-                    "min": 100000,
-                    "max": 100200
-                  }
-                },
-                "dimension": "minecraft:overworld"
-              },
-              "equipment": {
-                "chest": {
-                  "items": [
-                    "minecraft:elytra"
-                  ]
+        "player": {
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "position": {
+                "y": {
+                  "min": 100000,
+                  "max": 100200
                 }
+              },
+              "dimension": "minecraft:overworld"
+            },
+            "minecraft:equipment": {
+              "chest": {
+                "items": [
+                  "minecraft:elytra"
+                ]
               }
             }
-          }
-        ]
+          },
+          "type": "minecraft:entity_properties"
+        }
       }
     }
   },

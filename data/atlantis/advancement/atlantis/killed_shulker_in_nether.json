@@ -19,18 +19,16 @@
     "killed_shulker": {
       "trigger": "minecraft:player_killed_entity",
       "conditions": {
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "type": "minecraft:shulker",
-              "location": {
-                "dimension": "minecraft:the_nether"
-              }
+        "entity": {
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:shulker",
+            "minecraft:location": {
+              "dimension": "minecraft:the_nether"
             }
-          }
-        ]
+          },
+          "type": "minecraft:entity_properties"
+        }
       }
     }
   },

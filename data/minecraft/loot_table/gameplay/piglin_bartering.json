@@ -12,9 +12,9 @@
         },
         {
           "type": "minecraft:tag",
-          "name": "atlantis:piglin_bartering_templates",
           "expand": true,
-          "weight": 2
+          "weight": 2,
+          "items": "#atlantis:piglin_bartering_templates"
         },
         {
           "type": "minecraft:item",

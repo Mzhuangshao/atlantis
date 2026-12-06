@@ -19,7 +19,7 @@
     "buried_treasure": {
       "trigger": "minecraft:player_generates_container_loot",
       "conditions": {
-        "loot_table": "minecraft:chests/buried_treasure"
+        "loot_tables": "minecraft:chests/buried_treasure"
       }
     }
   },

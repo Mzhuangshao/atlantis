@@ -19,14 +19,12 @@
     "in_swamp_hut": {
       "trigger": "minecraft:location",
       "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:location_check",
-            "predicate": {
-              "structures": "atlantis:swamp_hut"
-            }
-          }
-        ]
+        "player": {
+          "predicate": {
+            "structures": "minecraft:swamp_hut"
+          },
+          "type": "minecraft:location_check"
+        }
       }
     }
   },

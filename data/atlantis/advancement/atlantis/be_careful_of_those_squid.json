@@ -19,26 +19,23 @@
     "killed_squid": {
       "trigger": "minecraft:player_killed_entity",
       "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "type_specific": {
-                "type": "minecraft:player",
-                "stats": [
-                  {
-                    "type": "minecraft:killed",
-                    "stat": "minecraft:squid",
-                    "value": {
-                      "min": 50
-                    }
+        "player": {
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "stats": [
+                {
+                  "type": "minecraft:killed",
+                  "stat": "minecraft:squid",
+                  "value": {
+                    "min": 50
                   }
-                ]
-              }
+                }
+              ]
             }
-          }
-        ]
+          },
+          "type": "minecraft:entity_properties"
+        }
       }
     }
   },

@@ -14,19 +14,17 @@
               "name": "atlantis:fishing/ocean"
             }
           ],
-          "conditions": [
-            {
-              "condition": "minecraft:any_of",
-              "terms": [
-                {
-                  "condition": "minecraft:location_check",
-                  "predicate": {
-                    "biomes": "#minecraft:is_ocean"
-                  }
-                }
-              ]
-            }
-          ]
+          "condition": {
+            "terms": [
+              {
+                "predicate": {
+                  "biomes": "#minecraft:is_ocean"
+                },
+                "type": "minecraft:location_check"
+              }
+            ],
+            "type": "minecraft:any_of"
+          }
         },
         {
           "type": "minecraft:item",
@@ -38,19 +36,17 @@
               "name": "atlantis:fishing/taiga"
             }
           ],
-          "conditions": [
-            {
-              "condition": "minecraft:any_of",
-              "terms": [
-                {
-                  "condition": "minecraft:location_check",
-                  "predicate": {
-                    "biomes": "#minecraft:is_taiga"
-                  }
-                }
-              ]
-            }
-          ]
+          "condition": {
+            "terms": [
+              {
+                "predicate": {
+                  "biomes": "#minecraft:is_taiga"
+                },
+                "type": "minecraft:location_check"
+              }
+            ],
+            "type": "minecraft:any_of"
+          }
         },
         {
           "type": "minecraft:item",
@@ -62,19 +58,17 @@
               "name": "atlantis:fishing/jungle"
             }
           ],
-          "conditions": [
-            {
-              "condition": "minecraft:any_of",
-              "terms": [
-                {
-                  "condition": "minecraft:location_check",
-                  "predicate": {
-                    "biomes": "#minecraft:is_jungle"
-                  }
-                }
-              ]
-            }
-          ]
+          "condition": {
+            "terms": [
+              {
+                "predicate": {
+                  "biomes": "#minecraft:is_jungle"
+                },
+                "type": "minecraft:location_check"
+              }
+            ],
+            "type": "minecraft:any_of"
+          }
         },
         {
           "type": "minecraft:item",
@@ -86,19 +80,19 @@
               "name": "atlantis:fishing/sunflower_plains"
             }
           ],
-          "conditions": [
-            {
-              "condition": "minecraft:any_of",
-              "terms": [
-                {
-                  "condition": "minecraft:location_check",
-                  "predicate": {
-                    "biomes": ["minecraft:sunflower_plains"]
-                  }
-                }
-              ]
-            }
-          ]
+          "condition": {
+            "terms": [
+              {
+                "predicate": {
+                  "biomes": [
+                    "minecraft:sunflower_plains"
+                  ]
+                },
+                "type": "minecraft:location_check"
+              }
+            ],
+            "type": "minecraft:any_of"
+          }
         },
         {
           "type": "minecraft:item",
@@ -110,19 +104,19 @@
               "name": "atlantis:fishing/flower_forest"
             }
           ],
-          "conditions": [
-            {
-              "condition": "minecraft:any_of",
-              "terms": [
-                {
-                  "condition": "minecraft:location_check",
-                  "predicate": {
-                    "biomes": ["minecraft:flower_forest"]
-                  }
-                }
-              ]
-            }
-          ]
+          "condition": {
+            "terms": [
+              {
+                "predicate": {
+                  "biomes": [
+                    "minecraft:flower_forest"
+                  ]
+                },
+                "type": "minecraft:location_check"
+              }
+            ],
+            "type": "minecraft:any_of"
+          }
         },
         {
           "type": "minecraft:item",
