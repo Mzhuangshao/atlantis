@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:weighted_random_selector",
+  "features": [
+    {
+      "data": "atlantis:red_poplar_leaf_litter_checked",
+      "weight": 200
+    },
+    {
+      "data": "atlantis:orange_poplar_leaf_litter_checked",
+      "weight": 240
+    },
+    {
+      "data": "atlantis:yellow_poplar_leaf_litter_checked",
+      "weight": 90
+    },
+    {
+      "data": "atlantis:spruce_checked",
+      "weight": 27
+    },
+    {
+      "data": "minecraft:fallen_poplar_tree",
+      "weight": 120
+    }
+  ]
+}
