@@ -24,7 +24,7 @@
           "entity": "this",
           "predicate": {
             "minecraft:location": {
-              "biomes": "ocean"
+              "biomes": "minecraft:ocean"
             }
           }
         }

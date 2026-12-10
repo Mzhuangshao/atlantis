@@ -19,7 +19,7 @@
     "below_sea_wandering": {
       "trigger": "minecraft:enter_block",
       "conditions": {
-        "block": "minecraft:water"
+        "blocks": "minecraft:water"
       }
     }
   },
