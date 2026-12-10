@@ -176,15 +176,15 @@
                 }
               },
               "x": {
-                "cell_size": 1,
+                "cell_size": 4,
                 "mode": "interpolate_linear"
               },
               "y": {
-                "cell_size": 2,
+                "cell_size": 8,
                 "mode": "interpolate_linear"
               },
               "z": {
-                "cell_size": 1,
+                "cell_size": 4,
                 "mode": "interpolate_linear"
               }
             }
@@ -224,7 +224,23 @@
       "y_scale": 1
     },
     "surface_level": "atlantis:overworld/preliminary_surface_level",
-    "exclusion": 0.0
+    "exclusion": {
+      "type": "minecraft:min",
+      "left": {
+        "type": "minecraft:sub",
+        "left": -0.225,
+        "right": "minecraft:overworld/erosion"
+      },
+      "right": {
+        "type": "minecraft:max",
+        "left": {
+          "type": "minecraft:sub",
+          "left": "minecraft:overworld/depth",
+          "right": 0.9
+        },
+        "right": 0.0
+      }
+    }
   },
   "spawn_target": [
     {
