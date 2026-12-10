@@ -236,10 +236,6 @@
         -1.0,
         1.0
       ],
-      "minecraft:overworld/depth": [
-        0.0,
-        0.0
-      ],
       "minecraft:overworld/temperature": [
         -1.0,
         1.0
@@ -261,10 +257,6 @@
       "minecraft:overworld/erosion": [
         -1.0,
         1.0
-      ],
-      "minecraft:overworld/depth": [
-        0.0,
-        0.0
       ],
       "minecraft:overworld/temperature": [
         -1.0,
