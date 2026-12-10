@@ -1,0 +1,95 @@
+{
+  "elements": [
+    {
+      "element": {
+        "element_type": "minecraft:legacy_single_pool_element",
+        "location": "minecraft:abandoned_camp/tent/cherry_grove/tent_cherry_grove_1",
+        "processors": "atlantis:underwater_abandoned_camp",
+        "projection": "rigid"
+      },
+      "weight": 1
+    },
+    {
+      "element": {
+        "element_type": "minecraft:legacy_single_pool_element",
+        "location": "minecraft:abandoned_camp/tent/cherry_grove/tent_cherry_grove_2",
+        "processors": "atlantis:underwater_abandoned_camp",
+        "projection": "rigid"
+      },
+      "weight": 1
+    },
+    {
+      "element": {
+        "element_type": "minecraft:legacy_single_pool_element",
+        "location": "minecraft:abandoned_camp/tent/cherry_grove/tent_cherry_grove_3",
+        "processors": "atlantis:underwater_abandoned_camp",
+        "projection": "rigid"
+      },
+      "weight": 1
+    },
+    {
+      "element": {
+        "element_type": "minecraft:legacy_single_pool_element",
+        "location": "minecraft:abandoned_camp/tent/cherry_grove/tent_cherry_grove_4",
+        "processors": "atlantis:underwater_abandoned_camp",
+        "projection": "rigid"
+      },
+      "weight": 1
+    },
+    {
+      "element": {
+        "element_type": "minecraft:legacy_single_pool_element",
+        "location": "minecraft:abandoned_camp/tent/cherry_grove/tent_cherry_grove_5",
+        "processors": "atlantis:underwater_abandoned_camp",
+        "projection": "rigid"
+      },
+      "weight": 1
+    },
+    {
+      "element": {
+        "element_type": "minecraft:legacy_single_pool_element",
+        "location": "minecraft:abandoned_camp/tent/cherry_grove/tent_cherry_grove_6",
+        "processors": "atlantis:underwater_abandoned_camp",
+        "projection": "rigid"
+      },
+      "weight": 1
+    },
+    {
+      "element": {
+        "element_type": "minecraft:legacy_single_pool_element",
+        "location": "minecraft:abandoned_camp/tent/cherry_grove/tent_cherry_grove_7",
+        "processors": "atlantis:underwater_abandoned_camp",
+        "projection": "rigid"
+      },
+      "weight": 1
+    },
+    {
+      "element": {
+        "element_type": "minecraft:legacy_single_pool_element",
+        "location": "minecraft:abandoned_camp/tent/cherry_grove/tent_cherry_grove_8",
+        "processors": "atlantis:underwater_abandoned_camp",
+        "projection": "rigid"
+      },
+      "weight": 1
+    },
+    {
+      "element": {
+        "element_type": "minecraft:legacy_single_pool_element",
+        "location": "minecraft:abandoned_camp/tent/cherry_grove/tent_cherry_grove_9",
+        "processors": "atlantis:underwater_abandoned_camp",
+        "projection": "rigid"
+      },
+      "weight": 1
+    },
+    {
+      "element": {
+        "element_type": "minecraft:legacy_single_pool_element",
+        "location": "minecraft:abandoned_camp/tent/cherry_grove/tent_cherry_grove_10",
+        "processors": "atlantis:underwater_abandoned_camp",
+        "projection": "rigid"
+      },
+      "weight": 1
+    }
+  ],
+  "fallback": "minecraft:empty"
+}
