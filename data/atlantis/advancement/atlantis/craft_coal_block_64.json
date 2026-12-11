@@ -4,10 +4,12 @@
       "id": "minecraft:coal_block"
     },
     "title": {
-      "translate": "煤炭工业"
+      "translate": "advancements.atlantis.craft_coal_block_64.title",
+      "fallback": "煤炭工业"
     },
     "description": {
-      "translate": "集齐一组煤炭块"
+      "translate": "advancements.atlantis.craft_coal_block_64.description",
+      "fallback": "集齐一组煤炭块"
     },
     "frame": "goal",
     "show_toast": true,
@@ -21,9 +23,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:coal_block"
-            ],
+            "items": ["minecraft:coal_block"],
             "count": {
               "min": 64
             }

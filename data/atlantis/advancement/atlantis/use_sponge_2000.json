@@ -4,10 +4,12 @@
       "id": "minecraft:sponge"
     },
     "title": {
-      "translate": "重建亚特兰蒂斯！"
+      "translate": "advancements.atlantis.use_sponge_2000.title",
+      "fallback": "重建亚特兰蒂斯！"
     },
     "description": {
-      "translate": "累计使用海绵2000次"
+      "translate": "advancements.atlantis.use_sponge_2000.description",
+      "fallback": "累计使用海绵2000次"
     },
     "frame": "challenge",
     "show_toast": true,

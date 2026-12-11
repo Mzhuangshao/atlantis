@@ -4,10 +4,12 @@
       "id": "minecraft:netherite_block"
     },
     "title": {
-      "translate": "月干动力"
+      "translate": "advancements.atlantis.craft_netherite_block_64.title",
+      "fallback": "月干动力"
     },
     "description": {
-      "translate": "集齐一组下界合金块"
+      "translate": "advancements.atlantis.craft_netherite_block_64.description",
+      "fallback": "集齐一组下界合金块"
     },
     "frame": "challenge",
     "show_toast": true,
@@ -21,9 +23,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:netherite_block"
-            ],
+            "items": ["minecraft:netherite_block"],
             "count": {
               "min": 64
             }
@@ -32,10 +32,6 @@
       }
     }
   },
-  "requirements": [
-    [
-      "craft_netherite_block_64"
-    ]
-  ],
+  "requirements": [["craft_netherite_block_64"]],
   "sends_telemetry_event": false
 }

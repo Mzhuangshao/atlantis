@@ -4,10 +4,12 @@
       "id": "minecraft:copper_ingot"
     },
     "title": {
-      "translate": "获得铜锭"
+      "translate": "advancements.atlantis.get_copper_ingot.title",
+      "fallback": "避雷预锭"
     },
     "description": {
-      "translate": ""
+      "translate": "advancements.atlantis.get_copper_ingot.description",
+      "fallback": "获得铜锭"
     },
     "frame": "task",
     "show_toast": true,
@@ -21,18 +23,12 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:copper_ingot"
-            ]
+            "items": ["minecraft:copper_ingot"]
           }
         ]
       }
     }
   },
-  "requirements": [
-    [
-      "copper_ingot"
-    ]
-  ],
+  "requirements": [["copper_ingot"]],
   "sends_telemetry_event": false
 }

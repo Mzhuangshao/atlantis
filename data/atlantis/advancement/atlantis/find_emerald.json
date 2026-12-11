@@ -4,10 +4,12 @@
       "id": "minecraft:emerald"
     },
     "title": {
-      "translate": "我找到了！"
+      "translate": "advancements.atlantis.find_emerald.title",
+      "fallback": "我找到了！"
     },
     "description": {
-      "translate": "获得绿宝石"
+      "translate": "advancements.atlantis.find_emerald.description",
+      "fallback": "获得绿宝石"
     },
     "frame": "task",
     "show_toast": true,
@@ -21,18 +23,12 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:emerald"
-            ]
+            "items": ["minecraft:emerald"]
           }
         ]
       }
     }
   },
-  "requirements": [
-    [
-      "emerald"
-    ]
-  ],
+  "requirements": [["emerald"]],
   "sends_telemetry_event": false
 }

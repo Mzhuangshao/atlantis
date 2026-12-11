@@ -4,10 +4,12 @@
       "id": "minecraft:wooden_sword"
     },
     "title": {
-      "translate": "出击时间到！"
+      "translate": "advancements.atlantis.craft_wooden_sword.title",
+      "fallback": "出击时间到！"
     },
     "description": {
-      "translate": "使用木板和木棍来制作一把剑"
+      "translate": "advancements.atlantis.craft_wooden_sword.description",
+      "fallback": "使用木板和木棍来制作一把剑"
     },
     "frame": "task",
     "show_toast": true,
@@ -21,18 +23,12 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:wooden_sword"
-            ]
+            "items": ["minecraft:wooden_sword"]
           }
         ]
       }
     }
   },
-  "requirements": [
-    [
-      "wooden_sword"
-    ]
-  ],
+  "requirements": [["wooden_sword"]],
   "sends_telemetry_event": false
 }

@@ -4,10 +4,12 @@
       "id": "minecraft:wooden_pickaxe"
     },
     "title": {
-      "translate": "采矿时间到！"
+      "translate": "advancements.atlantis.craft_wooden_pickaxe.title",
+      "fallback": "采矿时间到！"
     },
     "description": {
-      "translate": "使用木板和木棍来制作一把镐子"
+      "translate": "advancements.atlantis.craft_wooden_pickaxe.description",
+      "fallback": "使用木板和木棍来制作一把镐子"
     },
     "frame": "task",
     "show_toast": true,
@@ -21,18 +23,12 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:wooden_pickaxe"
-            ]
+            "items": ["minecraft:wooden_pickaxe"]
           }
         ]
       }
     }
   },
-  "requirements": [
-    [
-      "wooden_pickaxe"
-    ]
-  ],
+  "requirements": [["wooden_pickaxe"]],
   "sends_telemetry_event": false
 }

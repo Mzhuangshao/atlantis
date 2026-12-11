@@ -4,10 +4,12 @@
       "id": "minecraft:coal"
     },
     "title": {
-      "translate": "获得煤炭"
+      "translate": "advancements.atlantis.find_coal.title",
+      "fallback": "火种计划"
     },
     "description": {
-      "translate": ""
+      "translate": "advancements.atlantis.find_coal.description",
+      "fallback": "获得煤炭"
     },
     "frame": "task",
     "show_toast": true,
@@ -21,18 +23,12 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:coal"
-            ]
+            "items": ["minecraft:coal"]
           }
         ]
       }
     }
   },
-  "requirements": [
-    [
-      "coal"
-    ]
-  ],
+  "requirements": [["coal"]],
   "sends_telemetry_event": false
 }

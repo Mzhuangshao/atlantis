@@ -4,10 +4,12 @@
       "id": "minecraft:crafting_table"
     },
     "title": {
-      "translate": "这是？工作台！"
+      "translate": "advancements.atlantis.crafting_table.title",
+      "fallback": "这是？工作台！"
     },
     "description": {
-      "translate": "用四个木板来制作一个工作台"
+      "translate": "advancements.atlantis.crafting_table.description",
+      "fallback": "用四个木板来制作一个工作台"
     },
     "frame": "task",
     "show_toast": true,
@@ -21,18 +23,12 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:crafting_table"
-            ]
+            "items": ["minecraft:crafting_table"]
           }
         ]
       }
     }
   },
-  "requirements": [
-    [
-      "crafting_table"
-    ]
-  ],
+  "requirements": [["crafting_table"]],
   "sends_telemetry_event": false
 }

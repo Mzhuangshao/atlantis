@@ -4,10 +4,12 @@
       "id": "minecraft:water_bucket"
     },
     "title": {
-      "translate": "踱海"
+      "translate": "advancements.atlantis.below_sea_wandering.title",
+      "fallback": "踱海"
     },
     "description": {
-      "translate": "世界淹没后，你走出保护屋，再次浸入水中"
+      "translate": "advancements.atlantis.below_sea_wandering.description",
+      "fallback": "世界淹没后，你走出保护屋，再次浸入水中"
     },
     "frame": "goal",
     "show_toast": false,
@@ -23,10 +25,6 @@
       }
     }
   },
-  "requirements": [
-    [
-      "below_sea_wandering"
-    ]
-  ],
+  "requirements": [["below_sea_wandering"]],
   "sends_telemetry_event": false
 }

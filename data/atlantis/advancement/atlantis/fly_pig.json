@@ -4,10 +4,12 @@
       "id": "minecraft:carrot_on_a_stick"
     },
     "title": {
-      "translate": "当猪飞的时候"
+      "translate": "advancements.atlantis.fly_pig.title",
+      "fallback": "当猪飞的时候"
     },
     "description": {
-      "translate": "骑着猪从悬崖上飞下"
+      "translate": "advancements.atlantis.fly_pig.description",
+      "fallback": "骑着猪从悬崖上飞下"
     },
     "frame": "challenge",
     "show_toast": true,

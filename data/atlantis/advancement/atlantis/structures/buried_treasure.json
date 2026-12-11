@@ -4,10 +4,12 @@
       "id": "minecraft:chest"
     },
     "title": {
-      "translate": "黄金时代的宝藏"
+      "translate": "advancements.atlantis.structures.buried_treasure.title",
+      "fallback": "黄金时代的宝藏"
     },
     "description": {
-      "translate": "打开埋藏的宝藏"
+      "translate": "advancements.atlantis.structures.buried_treasure.description",
+      "fallback": "这就是航海王的……打开埋藏的宝藏"
     },
     "frame": "task",
     "show_toast": true,

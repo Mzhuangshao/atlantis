@@ -4,10 +4,12 @@
       "id": "minecraft:ink_sac"
     },
     "title": {
-      "translate": "当心鱿鱼！"
+      "translate": "advancements.atlantis.be_careful_of_those_squid.title",
+      "fallback": "当心鱿鱼！"
     },
     "description": {
-      "translate": "累计干掉50只鱿鱼"
+      "translate": "advancements.atlantis.be_careful_of_those_squid.description",
+      "fallback": "累计干掉50只鱿鱼"
     },
     "frame": "task",
     "show_toast": true,
@@ -39,10 +41,6 @@
       }
     }
   },
-  "requirements": [
-    [
-      "killed_squid"
-    ]
-  ],
+  "requirements": [["killed_squid"]],
   "sends_telemetry_event": false
 }

@@ -4,10 +4,12 @@
       "id": "minecraft:lapis_block"
     },
     "title": {
-      "translate": "集齐一组青金石块"
+      "translate": "advancements.atlantis.craft_lapis_block_64.title",
+      "fallback": "蓝色空间"
     },
     "description": {
-      "text": ""
+      "translate": "advancements.atlantis.craft_lapis_block_64.description",
+      "fallback": "集齐一组青金石块"
     },
     "frame": "goal",
     "show_toast": true,
@@ -21,9 +23,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:lapis_block"
-            ],
+            "items": ["minecraft:lapis_block"],
             "count": {
               "min": 64
             }
@@ -32,10 +32,6 @@
       }
     }
   },
-  "requirements": [
-    [
-      "craft_lapis_block_64"
-    ]
-  ],
+  "requirements": [["craft_lapis_block_64"]],
   "sends_telemetry_event": false
 }

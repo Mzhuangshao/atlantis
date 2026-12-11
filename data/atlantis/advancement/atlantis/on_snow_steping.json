@@ -4,10 +4,12 @@
       "id": "minecraft:snow"
     },
     "title": {
-      "translate": "踏雪"
+      "translate": "advancements.atlantis.on_snow_steping.title",
+      "fallback": "踏雪"
     },
     "description": {
-      "translate": "后天的永久封冻"
+      "translate": "advancements.atlantis.on_snow_steping.description",
+      "fallback": "后天的永久封冻"
     },
     "frame": "goal",
     "show_toast": false,
@@ -24,9 +26,7 @@
           "predicate": {
             "minecraft:stepping_on": {
               "block": {
-                "blocks": [
-                  "minecraft:snow_block"
-                ]
+                "blocks": ["minecraft:snow_block"]
               }
             }
           },
@@ -35,10 +35,6 @@
       }
     }
   },
-  "requirements": [
-    [
-      "on_snow_steping"
-    ]
-  ],
+  "requirements": [["on_snow_steping"]],
   "sends_telemetry_event": false
 }

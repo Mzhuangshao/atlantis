@@ -4,10 +4,12 @@
       "id": "minecraft:emerald_block"
     },
     "title": {
-      "translate": "我发财了！"
+      "translate": "advancements.atlantis.craft_emerald_block_64.title",
+      "fallback": "我发财了！"
     },
     "description": {
-      "translate": "集齐一组绿宝石块"
+      "translate": "advancements.atlantis.craft_emerald_block_64.description",
+      "fallback": "集齐一组绿宝石块"
     },
     "frame": "goal",
     "show_toast": true,
@@ -21,9 +23,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:emerald_block"
-            ],
+            "items": ["minecraft:emerald_block"],
             "count": {
               "min": 64
             }
@@ -32,10 +32,6 @@
       }
     }
   },
-  "requirements": [
-    [
-      "craft_emerald_block_64"
-    ]
-  ],
+  "requirements": [["craft_emerald_block_64"]],
   "sends_telemetry_event": false
 }

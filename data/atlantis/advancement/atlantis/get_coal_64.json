@@ -4,10 +4,12 @@
       "id": "minecraft:coal_ore"
     },
     "title": {
-      "translate": "煤球蛋子"
+      "translate": "advancements.atlantis.get_coal_64.title",
+      "fallback": "煤球蛋子"
     },
     "description": {
-      "translate": "集齐一组煤炭"
+      "translate": "advancements.atlantis.get_coal_64.description",
+      "fallback": "集齐一组煤炭"
     },
     "frame": "task",
     "show_toast": true,
@@ -21,9 +23,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:coal"
-            ],
+            "items": ["minecraft:coal"],
             "count": {
               "min": 64
             }

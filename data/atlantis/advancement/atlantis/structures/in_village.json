@@ -4,10 +4,12 @@
       "id": "minecraft:bell"
     },
     "title": {
-      "translate": "绿宝石之殇"
+      "translate": "advancements.atlantis.structures.in_village.title",
+      "fallback": "水下农耕文明"
     },
     "description": {
-      "translate": "找到水下村庄"
+      "translate": "advancements.atlantis.structures.in_village.description",
+      "fallback": "很明显它们不知道植株不能在水里呼吸——找到水下村庄"
     },
     "frame": "task",
     "show_toast": true,

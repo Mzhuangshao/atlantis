@@ -4,10 +4,12 @@
       "id": "minecraft:redstone"
     },
     "title": {
-      "translate": "获得红石"
+      "translate": "advancements.atlantis.find_redstone.title",
+      "fallback": "生电入门"
     },
     "description": {
-      "translate": ""
+      "translate": "advancements.atlantis.find_redstone.description",
+      "fallback": "获得红石"
     },
     "frame": "task",
     "show_toast": true,
@@ -21,18 +23,12 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:redstone"
-            ]
+            "items": ["minecraft:redstone"]
           }
         ]
       }
     }
   },
-  "requirements": [
-    [
-      "redstone"
-    ]
-  ],
+  "requirements": [["redstone"]],
   "sends_telemetry_event": false
 }

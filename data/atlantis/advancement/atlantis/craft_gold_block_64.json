@@ -4,10 +4,12 @@
       "id": "minecraft:gold_block"
     },
     "title": {
-      "translate": "华尔街奇迹"
+      "translate": "advancements.atlantis.craft_gold_block_64.title",
+      "fallback": "华尔街奇迹"
     },
     "description": {
-      "translate": "集齐一组金块"
+      "translate": "advancements.atlantis.craft_gold_block_64.description",
+      "fallback": "集齐一组金块"
     },
     "frame": "goal",
     "show_toast": true,
@@ -21,9 +23,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:gold_block"
-            ],
+            "items": ["minecraft:gold_block"],
             "count": {
               "min": 64
             }
@@ -32,10 +32,6 @@
       }
     }
   },
-  "requirements": [
-    [
-      "craft_gold_block_64"
-    ]
-  ],
+  "requirements": [["craft_gold_block_64"]],
   "sends_telemetry_event": false
 }

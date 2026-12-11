@@ -4,10 +4,12 @@
       "id": "minecraft:dark_prismarine"
     },
     "title": {
-      "translate": "激光舞蹈"
+      "translate": "advancements.atlantis.structures.in_monument.title",
+      "fallback": "老大哥在看着你"
     },
     "description": {
-      "translate": "找到海底神殿"
+      "translate": "advancements.atlantis.structures.in_monument.description",
+      "fallback": "旋转，跳跃，我闭着——找到海底神殿"
     },
     "frame": "task",
     "show_toast": true,

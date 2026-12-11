@@ -4,10 +4,12 @@
       "id": "minecraft:ochre_froglight"
     },
     "title": {
-      "translate": "重见天日"
+      "translate": "advancements.atlantis.back_above_sea_level.title",
+      "fallback": "重见天日"
     },
     "description": {
-      "translate": "浮出水面"
+      "translate": "advancements.atlantis.back_above_sea_level.description",
+      "fallback": "浮出水面"
     },
     "frame": "goal",
     "show_toast": true,
@@ -42,10 +44,6 @@
       }
     }
   },
-  "requirements": [
-    [
-      "back_above_sea_level"
-    ]
-  ],
+  "requirements": [["back_above_sea_level"]],
   "sends_telemetry_event": false
 }

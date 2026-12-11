@@ -4,10 +4,12 @@
       "id": "minecraft:diamond_ore"
     },
     "title": {
-      "translate": "矿物爱好者"
+      "translate": "advancements.atlantis.all_ore_only_stone.title",
+      "fallback": "地质学入门"
     },
     "description": {
-      "translate": "集齐主世界所有浅层矿石"
+      "translate": "advancements.atlantis.all_ore_only_stone.description",
+      "fallback": "集齐主世界所有浅层矿石"
     },
     "frame": "task",
     "show_toast": true,
@@ -21,9 +23,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:coal_ore"
-            ]
+            "items": ["minecraft:coal_ore"]
           }
         ]
       }
@@ -33,9 +33,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:iron_ore"
-            ]
+            "items": ["minecraft:iron_ore"]
           }
         ]
       }
@@ -45,9 +43,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:diamond_ore"
-            ]
+            "items": ["minecraft:diamond_ore"]
           }
         ]
       }
@@ -57,9 +53,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:redstone_ore"
-            ]
+            "items": ["minecraft:redstone_ore"]
           }
         ]
       }
@@ -69,9 +63,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:gold_ore"
-            ]
+            "items": ["minecraft:gold_ore"]
           }
         ]
       }
@@ -81,9 +73,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:copper_ore"
-            ]
+            "items": ["minecraft:copper_ore"]
           }
         ]
       }
@@ -93,9 +83,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:emerald_ore"
-            ]
+            "items": ["minecraft:emerald_ore"]
           }
         ]
       }
@@ -105,39 +93,21 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:lapis_ore"
-            ]
+            "items": ["minecraft:lapis_ore"]
           }
         ]
       }
     }
   },
   "requirements": [
-    [
-      "coal_ore"
-    ],
-    [
-      "iron_ore"
-    ],
-    [
-      "diamond_ore"
-    ],
-    [
-      "redstone_ore"
-    ],
-    [
-      "gold_ore"
-    ],
-    [
-      "copper_ore"
-    ],
-    [
-      "emerald_ore"
-    ],
-    [
-      "lapis_ore"
-    ]
+    ["coal_ore"],
+    ["iron_ore"],
+    ["diamond_ore"],
+    ["redstone_ore"],
+    ["gold_ore"],
+    ["copper_ore"],
+    ["emerald_ore"],
+    ["lapis_ore"]
   ],
   "sends_telemetry_event": false
 }

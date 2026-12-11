@@ -4,10 +4,12 @@
       "id": "minecraft:glass"
     },
     "title": {
-      "translate": "穹顶之下"
+      "translate": "advancements.atlantis.place_glass_640.title",
+      "fallback": "穹顶之下"
     },
     "description": {
-      "translate": "累计放置十组玻璃"
+      "translate": "advancements.atlantis.place_glass_640.description",
+      "fallback": "累计放置十组玻璃"
     },
     "frame": "goal",
     "show_toast": true,

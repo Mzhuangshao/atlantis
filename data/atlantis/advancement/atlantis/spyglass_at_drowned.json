@@ -4,10 +4,12 @@
       "id": "minecraft:spyglass"
     },
     "title": {
-      "translate": "那是美人鱼吗？"
+      "translate": "advancements.atlantis.spyglass_at_drowned.title",
+      "fallback": "我们受过专业训练"
     },
     "description": {
-      "translate": "透过望远镜观测溺尸"
+      "translate": "advancements.atlantis.spyglass_at_drowned.description",
+      "fallback": "透过望远镜观测溺尸——除非忍不住"
     },
     "frame": "task",
     "show_toast": true,
@@ -36,10 +38,6 @@
       }
     }
   },
-  "requirements": [
-    [
-      "spyglass_at_drowned"
-    ]
-  ],
+  "requirements": [["spyglass_at_drowned"]],
   "sends_telemetry_event": true
 }

@@ -4,10 +4,12 @@
       "id": "minecraft:ancient_debris"
     },
     "title": {
-      "translate": "周期表"
+      "translate": "advancements.atlantis.all_ore.title",
+      "fallback": "门捷列夫的微笑"
     },
     "description": {
-      "translate": "集齐所有矿石"
+      "translate": "advancements.atlantis.all_ore.description",
+      "fallback": "集齐所有矿石"
     },
     "frame": "challenge",
     "show_toast": true,
@@ -21,9 +23,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:coal_ore"
-            ]
+            "items": ["minecraft:coal_ore"]
           }
         ]
       }
@@ -33,9 +33,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:iron_ore"
-            ]
+            "items": ["minecraft:iron_ore"]
           }
         ]
       }
@@ -45,9 +43,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:diamond_ore"
-            ]
+            "items": ["minecraft:diamond_ore"]
           }
         ]
       }
@@ -57,9 +53,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:redstone_ore"
-            ]
+            "items": ["minecraft:redstone_ore"]
           }
         ]
       }
@@ -69,9 +63,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:gold_ore"
-            ]
+            "items": ["minecraft:gold_ore"]
           }
         ]
       }
@@ -81,9 +73,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:copper_ore"
-            ]
+            "items": ["minecraft:copper_ore"]
           }
         ]
       }
@@ -93,9 +83,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:emerald_ore"
-            ]
+            "items": ["minecraft:emerald_ore"]
           }
         ]
       }
@@ -105,9 +93,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:lapis_ore"
-            ]
+            "items": ["minecraft:lapis_ore"]
           }
         ]
       }
@@ -117,9 +103,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:deepslate_coal_ore"
-            ]
+            "items": ["minecraft:deepslate_coal_ore"]
           }
         ]
       }
@@ -129,9 +113,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:deepslate_iron_ore"
-            ]
+            "items": ["minecraft:deepslate_iron_ore"]
           }
         ]
       }
@@ -141,9 +123,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:deepslate_diamond_ore"
-            ]
+            "items": ["minecraft:deepslate_diamond_ore"]
           }
         ]
       }
@@ -153,9 +133,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:deepslate_redstone_ore"
-            ]
+            "items": ["minecraft:deepslate_redstone_ore"]
           }
         ]
       }
@@ -165,9 +143,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:deepslate_gold_ore"
-            ]
+            "items": ["minecraft:deepslate_gold_ore"]
           }
         ]
       }
@@ -177,9 +153,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:deepslate_copper_ore"
-            ]
+            "items": ["minecraft:deepslate_copper_ore"]
           }
         ]
       }
@@ -189,9 +163,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:deepslate_emerald_ore"
-            ]
+            "items": ["minecraft:deepslate_emerald_ore"]
           }
         ]
       }
@@ -201,9 +173,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:deepslate_lapis_ore"
-            ]
+            "items": ["minecraft:deepslate_lapis_ore"]
           }
         ]
       }
@@ -213,9 +183,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:nether_quartz_ore"
-            ]
+            "items": ["minecraft:nether_quartz_ore"]
           }
         ]
       }
@@ -225,9 +193,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:nether_gold_ore"
-            ]
+            "items": ["minecraft:nether_gold_ore"]
           }
         ]
       }
@@ -237,72 +203,32 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:ancient_debris"
-            ]
+            "items": ["minecraft:ancient_debris"]
           }
         ]
       }
     }
   },
   "requirements": [
-    [
-      "coal_ore"
-    ],
-    [
-      "iron_ore"
-    ],
-    [
-      "diamond_ore"
-    ],
-    [
-      "redstone_ore"
-    ],
-    [
-      "gold_ore"
-    ],
-    [
-      "copper_ore"
-    ],
-    [
-      "emerald_ore"
-    ],
-    [
-      "lapis_ore"
-    ],
-    [
-      "deepslate_coal_ore"
-    ],
-    [
-      "deepslate_iron_ore"
-    ],
-    [
-      "deepslate_diamond_ore"
-    ],
-    [
-      "deepslate_redstone_ore"
-    ],
-    [
-      "deepslate_gold_ore"
-    ],
-    [
-      "deepslate_copper_ore"
-    ],
-    [
-      "deepslate_emerald_ore"
-    ],
-    [
-      "deepslate_lapis_ore"
-    ],
-    [
-      "nether_quartz_ore"
-    ],
-    [
-      "nether_gold_ore"
-    ],
-    [
-      "ancient_debris"
-    ]
+    ["coal_ore"],
+    ["iron_ore"],
+    ["diamond_ore"],
+    ["redstone_ore"],
+    ["gold_ore"],
+    ["copper_ore"],
+    ["emerald_ore"],
+    ["lapis_ore"],
+    ["deepslate_coal_ore"],
+    ["deepslate_iron_ore"],
+    ["deepslate_diamond_ore"],
+    ["deepslate_redstone_ore"],
+    ["deepslate_gold_ore"],
+    ["deepslate_copper_ore"],
+    ["deepslate_emerald_ore"],
+    ["deepslate_lapis_ore"],
+    ["nether_quartz_ore"],
+    ["nether_gold_ore"],
+    ["ancient_debris"]
   ],
   "sends_telemetry_event": false
 }

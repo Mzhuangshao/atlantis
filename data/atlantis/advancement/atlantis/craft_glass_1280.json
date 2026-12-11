@@ -4,10 +4,12 @@
       "id": "minecraft:glass"
     },
     "title": {
-      "translate": "累计制作二十组玻璃"
+      "translate": "advancements.atlantis.craft_glass_1280.title",
+      "fallback": "温室计划"
     },
     "description": {
-      "text": ""
+      "translate": "advancements.atlantis.craft_glass_1280.description",
+      "fallback": "累计制作二十组玻璃"
     },
     "frame": "goal",
     "show_toast": true,

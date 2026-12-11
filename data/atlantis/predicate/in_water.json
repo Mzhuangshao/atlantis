@@ -3,9 +3,7 @@
   "entity": "this",
   "predicate": {
     "minecraft:type_specific/player": {
-      "gamemode": [
-        "survival"
-      ],
+      "gamemode": ["survival"],
       "advancements": {
         "atlantis:atlantis/below_sea_wandering": true
       }

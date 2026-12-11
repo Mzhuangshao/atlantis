@@ -4,10 +4,12 @@
       "id": "minecraft:packed_ice"
     },
     "title": {
-      "translate": "世界屋脊"
+      "translate": "advancements.atlantis.roof_of_the_world_frozen.title",
+      "fallback": "新极点"
     },
     "description": {
-      "translate": "登上露出水面的冰封山峰"
+      "translate": "advancements.atlantis.roof_of_the_world_frozen.description",
+      "fallback": "之后，这里就是世界新的尽头——登上露出水面的冰封山峰"
     },
     "frame": "challenge",
     "show_toast": true,
@@ -45,10 +47,6 @@
       }
     }
   },
-  "requirements": [
-    [
-      "frozen_peaks"
-    ]
-  ],
+  "requirements": [["frozen_peaks"]],
   "sends_telemetry_event": false
 }

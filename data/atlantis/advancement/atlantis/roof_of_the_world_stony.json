@@ -4,10 +4,12 @@
       "id": "minecraft:calcite"
     },
     "title": {
-      "translate": "乌卡兰巴"
+      "translate": "advancements.atlantis.roof_of_the_world_stony.title",
+      "fallback": "乌卡兰巴"
     },
     "description": {
-      "translate": "登上露出水面的裸岩山峰"
+      "translate": "advancements.atlantis.roof_of_the_world_stony.description",
+      "fallback": "人类从非洲大陆走下世界——登上露出水面的裸岩山峰"
     },
     "frame": "challenge",
     "show_toast": true,
@@ -32,10 +34,7 @@
               "biomes": "minecraft:stony_peaks",
               "dimension": "minecraft:overworld",
               "block": {
-                "blocks": [
-                  "minecraft:stone",
-                  "minecraft:calcite"
-                ]
+                "blocks": ["minecraft:stone", "minecraft:calcite"]
               }
             }
           },
@@ -44,10 +43,6 @@
       }
     }
   },
-  "requirements": [
-    [
-      "stony_peaks"
-    ]
-  ],
+  "requirements": [["stony_peaks"]],
   "sends_telemetry_event": false
 }

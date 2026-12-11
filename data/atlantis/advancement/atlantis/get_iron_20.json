@@ -4,10 +4,12 @@
       "id": "minecraft:iron_ingot"
     },
     "title": {
-      "translate": "你怕不怕！"
+      "translate": "advancements.atlantis.get_iron_20.title",
+      "fallback": "你怕不怕！"
     },
     "description": {
-      "translate": "集齐20块铁锭"
+      "translate": "advancements.atlantis.get_iron_20.description",
+      "fallback": "集齐20块铁锭"
     },
     "frame": "task",
     "show_toast": true,
@@ -21,9 +23,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:iron_ingot"
-            ],
+            "items": ["minecraft:iron_ingot"],
             "count": {
               "min": 20
             }
@@ -32,10 +32,6 @@
       }
     }
   },
-  "requirements": [
-    [
-      "get_iron_20"
-    ]
-  ],
+  "requirements": [["get_iron_20"]],
   "sends_telemetry_event": false
 }

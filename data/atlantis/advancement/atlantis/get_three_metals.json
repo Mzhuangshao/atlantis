@@ -4,10 +4,12 @@
       "id": "minecraft:iron_ingot"
     },
     "title": {
-      "translate": "冶金时代"
+      "translate": "advancements.atlantis.get_three_metals.title",
+      "fallback": "冶金时代"
     },
     "description": {
-      "translate": "集齐铁锭、铜锭、金锭各一组"
+      "translate": "advancements.atlantis.get_three_metals.description",
+      "fallback": "集齐铁锭、铜锭、金锭各一组"
     },
     "frame": "task",
     "show_toast": true,
@@ -21,9 +23,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:iron_ingot"
-            ],
+            "items": ["minecraft:iron_ingot"],
             "count": {
               "min": 64
             }
@@ -36,9 +36,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:gold_ingot"
-            ],
+            "items": ["minecraft:gold_ingot"],
             "count": {
               "min": 64
             }
@@ -51,9 +49,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:copper_ingot"
-            ],
+            "items": ["minecraft:copper_ingot"],
             "count": {
               "min": 64
             }
@@ -62,16 +58,6 @@
       }
     }
   },
-  "requirements": [
-    [
-      "iron_ingot"
-    ],
-    [
-      "gold_ingot"
-    ],
-    [
-      "copper_ingot"
-    ]
-  ],
+  "requirements": [["iron_ingot"], ["gold_ingot"], ["copper_ingot"]],
   "sends_telemetry_event": false
 }

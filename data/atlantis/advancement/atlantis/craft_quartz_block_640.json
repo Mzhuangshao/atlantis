@@ -4,10 +4,12 @@
       "id": "minecraft:quartz_block"
     },
     "title": {
-      "translate": "累计制作十组石英块"
+      "translate": "advancements.atlantis.craft_quartz_block_640.title",
+      "fallback": "大理石工坊"
     },
     "description": {
-      "text": ""
+      "translate": "advancements.atlantis.craft_quartz_block_640.description",
+      "fallback": "累计制作十组石英块"
     },
     "frame": "task",
     "show_toast": true,

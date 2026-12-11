@@ -4,10 +4,12 @@
       "id": "minecraft:enchanted_golden_apple"
     },
     "title": {
-      "translate": "君临天下"
+      "translate": "advancements.atlantis.overpowered.title",
+      "fallback": "君临天下"
     },
     "description": {
-      "translate": "吃掉一个附魔金苹果"
+      "translate": "advancements.atlantis.overpowered.description",
+      "fallback": "吃掉一个附魔金苹果"
     },
     "frame": "challenge",
     "show_toast": true,
@@ -25,10 +27,6 @@
       }
     }
   },
-  "requirements": [
-    [
-      "enchanted_golden_apple"
-    ]
-  ],
+  "requirements": [["enchanted_golden_apple"]],
   "sends_telemetry_event": false
 }

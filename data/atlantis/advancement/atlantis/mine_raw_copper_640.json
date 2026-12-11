@@ -4,10 +4,12 @@
       "id": "minecraft:raw_copper"
     },
     "title": {
-      "translate": "太多啦！"
+      "translate": "advancements.atlantis.mine_raw_copper_640.title",
+      "fallback": "太多啦！"
     },
     "description": {
-      "translate": "获得十组粗铜"
+      "translate": "advancements.atlantis.mine_raw_copper_640.description",
+      "fallback": "获得十组粗铜"
     },
     "frame": "task",
     "show_toast": true,
@@ -39,10 +41,6 @@
       }
     }
   },
-  "requirements": [
-    [
-      "raw_copper"
-    ]
-  ],
+  "requirements": [["raw_copper"]],
   "sends_telemetry_event": false
 }

@@ -4,10 +4,12 @@
       "id": "minecraft:beacon"
     },
     "title": {
-      "translate": "水中引航"
+      "translate": "advancements.atlantis.craft_beacon_5.title",
+      "fallback": "水中引航"
     },
     "description": {
-      "translate": "合成5个信标"
+      "translate": "advancements.atlantis.craft_beacon_5.description",
+      "fallback": "合成5个信标"
     },
     "frame": "goal",
     "show_toast": true,
@@ -39,10 +41,6 @@
       }
     }
   },
-  "requirements": [
-    [
-      "craft_beacon_5"
-    ]
-  ],
+  "requirements": [["craft_beacon_5"]],
   "sends_telemetry_event": false
 }

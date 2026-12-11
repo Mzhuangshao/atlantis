@@ -4,10 +4,12 @@
       "id": "minecraft:cactus"
     },
     "title": {
-      "translate": "我们群主也可以"
+      "translate": "advancements.atlantis.step_on_cactus.title",
+      "fallback": "我们群主也可以"
     },
     "description": {
-      "translate": "踩上一株仙人掌"
+      "translate": "advancements.atlantis.step_on_cactus.description",
+      "fallback": "踩上一株仙人掌"
     },
     "frame": "task",
     "show_toast": true,
@@ -24,9 +26,7 @@
           "predicate": {
             "minecraft:stepping_on": {
               "block": {
-                "blocks": [
-                  "minecraft:cactus"
-                ]
+                "blocks": ["minecraft:cactus"]
               }
             }
           },
@@ -35,10 +35,6 @@
       }
     }
   },
-  "requirements": [
-    [
-      "step_on_cactus"
-    ]
-  ],
+  "requirements": [["step_on_cactus"]],
   "sends_telemetry_event": false
 }

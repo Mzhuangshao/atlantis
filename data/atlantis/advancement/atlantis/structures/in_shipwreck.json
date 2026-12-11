@@ -4,10 +4,12 @@
       "id": "minecraft:black_banner"
     },
     "title": {
-      "translate": "沉没的垂死海鸥"
+      "translate": "advancements.atlantis.structures.in_shipwreck.title",
+      "fallback": "沉没的垂死海鸥"
     },
     "description": {
-      "translate": "找到沉船"
+      "translate": "advancements.atlantis.structures.in_shipwreck.description",
+      "fallback": "我那该死的船长呢！——找到沉船"
     },
     "frame": "task",
     "show_toast": true,
@@ -21,10 +23,7 @@
       "conditions": {
         "player": {
           "predicate": {
-            "structures": [
-              "minecraft:shipwreck",
-              "minecraft:shipwreck_beached"
-            ]
+            "structures": ["minecraft:shipwreck", "minecraft:shipwreck_beached"]
           },
           "type": "minecraft:location_check"
         }

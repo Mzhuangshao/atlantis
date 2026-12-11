@@ -4,12 +4,14 @@
       "id": "minecraft:packed_ice"
     },
     "title": {
-      "translate": "亚特兰蒂斯",
+      "translate": "advancements.atlantis.root.title",
+      "fallback": "亚特兰蒂斯",
       "color": "#0000AA",
       "bold": true
     },
     "description": {
-      "translate": "水寒火暖。",
+      "translate": "advancements.atlantis.root.description",
+      "fallback": "水寒火暖。",
       "color": "#B0A4E3"
     },
     "background": "minecraft:block/packed_ice",

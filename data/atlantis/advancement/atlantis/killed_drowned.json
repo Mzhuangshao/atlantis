@@ -4,10 +4,12 @@
       "id": "minecraft:nautilus_shell"
     },
     "title": {
-      "translate": "这是水猴子吗？"
+      "translate": "advancements.atlantis.killed_drowned.title",
+      "fallback": "这是水猴子吗？"
     },
     "description": {
-      "translate": "杀死一只溺尸"
+      "translate": "advancements.atlantis.killed_drowned.description",
+      "fallback": "杀死一只溺尸"
     },
     "frame": "task",
     "show_toast": true,

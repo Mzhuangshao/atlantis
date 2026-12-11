@@ -4,10 +4,12 @@
       "id": "minecraft:apple"
     },
     "title": {
-      "translate": "苹果日"
+      "translate": "advancements.atlantis.apple_day.title",
+      "fallback": "苹果日"
     },
     "description": {
-      "translate": "医生远离我"
+      "translate": "advancements.atlantis.apple_day.description",
+      "fallback": "医生远离我"
     },
     "frame": "task",
     "show_toast": true,
@@ -21,18 +23,12 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:apple"
-            ]
+            "items": ["minecraft:apple"]
           }
         ]
       }
     }
   },
-  "requirements": [
-    [
-      "apple"
-    ]
-  ],
+  "requirements": [["apple"]],
   "sends_telemetry_event": false
 }

@@ -1,23 +1,25 @@
 {
   "display": {
     "icon": {
-      "id": "minecraft:drowned_spawn_egg"
+      "id": "minecraft:redstone_lamp"
     },
     "title": {
-      "translate": "杀死大海"
+      "translate": "advancements.atlantis.redstone_votive_lamp.title",
+      "fallback": "长明灯"
     },
     "description": {
-      "translate": "累计干掉100只溺尸"
+      "translate": "advancements.atlantis.redstone_votive_lamp.description",
+      "fallback": "累计合成两组红石灯"
     },
-    "frame": "goal",
+    "frame": "task",
     "show_toast": true,
     "announce_to_chat": true,
     "hidden": false
   },
-  "parent": "atlantis:atlantis/killed_drowned",
+  "parent": "atlantis:atlantis/rise_of_atlantis",
   "criteria": {
-    "killed_the_seas": {
-      "trigger": "minecraft:player_killed_entity",
+    "redstone_lamp": {
+      "trigger": "minecraft:inventory_changed",
       "conditions": {
         "player": {
           "entity": "this",
@@ -25,10 +27,10 @@
             "minecraft:type_specific/player": {
               "stats": [
                 {
-                  "type": "minecraft:killed",
-                  "stat": "minecraft:drowned",
+                  "type": "minecraft:crafted",
+                  "stat": "minecraft:redstone_lamp",
                   "value": {
-                    "min": 100
+                    "min": 128
                   }
                 }
               ]
@@ -39,10 +41,5 @@
       }
     }
   },
-  "requirements": [
-    [
-      "killed_the_seas"
-    ]
-  ],
   "sends_telemetry_event": false
 }

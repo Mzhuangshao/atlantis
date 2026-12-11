@@ -4,10 +4,12 @@
       "id": "minecraft:dark_oak_planks"
     },
     "title": {
-      "translate": "淘金者的遗憾"
+      "translate": "advancements.atlantis.structures.in_mineshaft_mesa.title",
+      "fallback": "淘金者的遗憾"
     },
     "description": {
-      "translate": "找到恶地废弃矿井"
+      "translate": "advancements.atlantis.structures.in_mineshaft_mesa.description",
+      "fallback": "找到恶地废弃矿井"
     },
     "frame": "task",
     "show_toast": false,

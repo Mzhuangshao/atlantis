@@ -4,10 +4,12 @@
       "id": "minecraft:furnace"
     },
     "title": {
-      "translate": "「热」门「焦」点"
+      "translate": "advancements.atlantis.furnace.title",
+      "fallback": "「热」门「焦」点"
     },
     "description": {
-      "translate": "用八个圆石来制作一个熔炉"
+      "translate": "advancements.atlantis.furnace.description",
+      "fallback": "用八个圆石来制作一个熔炉"
     },
     "frame": "task",
     "show_toast": true,
@@ -21,18 +23,12 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:furnace"
-            ]
+            "items": ["minecraft:furnace"]
           }
         ]
       }
     }
   },
-  "requirements": [
-    [
-      "furnace"
-    ]
-  ],
+  "requirements": [["furnace"]],
   "sends_telemetry_event": false
 }

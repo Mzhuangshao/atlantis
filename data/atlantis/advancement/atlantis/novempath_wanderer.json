@@ -4,10 +4,12 @@
       "id": "minecraft:kelp"
     },
     "title": {
-      "translate": "九方旅人"
+      "translate": "advancements.atlantis.novempath_wanderer.title",
+      "fallback": "九方旅人"
     },
     "description": {
-      "translate": "游历所有海洋群系"
+      "translate": "advancements.atlantis.novempath_wanderer.description",
+      "fallback": "游历所有海洋群系"
     },
     "frame": "goal",
     "show_toast": true,
@@ -144,33 +146,15 @@
     }
   },
   "requirements": [
-    [
-      "ocean"
-    ],
-    [
-      "deep_ocean"
-    ],
-    [
-      "warm_ocean"
-    ],
-    [
-      "cold_ocean"
-    ],
-    [
-      "deep_cold_ocean"
-    ],
-    [
-      "lukewarm_ocean"
-    ],
-    [
-      "frozen_ocean"
-    ],
-    [
-      "deep_frozen_ocean"
-    ],
-    [
-      "deep_lukewarm_ocean"
-    ]
+    ["ocean"],
+    ["deep_ocean"],
+    ["warm_ocean"],
+    ["cold_ocean"],
+    ["deep_cold_ocean"],
+    ["lukewarm_ocean"],
+    ["frozen_ocean"],
+    ["deep_frozen_ocean"],
+    ["deep_lukewarm_ocean"]
   ],
   "sends_telemetry_event": false
 }

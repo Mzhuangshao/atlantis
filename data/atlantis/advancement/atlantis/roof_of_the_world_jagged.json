@@ -4,10 +4,12 @@
       "id": "minecraft:snow_block"
     },
     "title": {
-      "translate": "世界屋脊"
+      "translate": "advancements.atlantis.roof_of_the_world_jagged.title",
+      "fallback": "珠穆朗玛"
     },
     "description": {
-      "translate": "登上露出水面的尖峭山峰"
+      "translate": "advancements.atlantis.roof_of_the_world_jagged.description",
+      "fallback": "人类启航见到的第一艘，不再会是最后一艘——登上露出水面的尖峭山峰"
     },
     "frame": "challenge",
     "show_toast": true,
@@ -32,10 +34,7 @@
               "biomes": "minecraft:jagged_peaks",
               "dimension": "minecraft:overworld",
               "block": {
-                "blocks": [
-                  "minecraft:snow_block",
-                  "minecraft:stone"
-                ]
+                "blocks": ["minecraft:snow_block", "minecraft:stone"]
               }
             }
           },
@@ -44,10 +43,6 @@
       }
     }
   },
-  "requirements": [
-    [
-      "jagged_peaks"
-    ]
-  ],
+  "requirements": [["jagged_peaks"]],
   "sends_telemetry_event": false
 }

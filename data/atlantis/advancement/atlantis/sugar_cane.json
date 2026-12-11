@@ -4,10 +4,12 @@
       "id": "minecraft:sugar_cane"
     },
     "title": {
-      "translate": "获得甘蔗"
+      "translate": "advancements.atlantis.sugar_cane.title",
+      "fallback": "会思考的苇草"
     },
     "description": {
-      "translate": "与游商交易获得甘蔗"
+      "translate": "advancements.atlantis.sugar_cane.description",
+      "fallback": "与游商交易获得甘蔗"
     },
     "frame": "task",
     "show_toast": true,
@@ -21,18 +23,12 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:sugar_cane"
-            ]
+            "items": ["minecraft:sugar_cane"]
           }
         ]
       }
     }
   },
-  "requirements": [
-    [
-      "sugar_cane"
-    ]
-  ],
+  "requirements": [["sugar_cane"]],
   "sends_telemetry_event": false
 }

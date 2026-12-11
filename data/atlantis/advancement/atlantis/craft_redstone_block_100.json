@@ -4,10 +4,12 @@
       "id": "minecraft:redstone_block"
     },
     "title": {
-      "translate": "无尽能源"
+      "translate": "advancements.atlantis.craft_redstone_block_100.title",
+      "fallback": "无尽能源"
     },
     "description": {
-      "translate": "合成100块红石块"
+      "translate": "advancements.atlantis.craft_redstone_block_100.description",
+      "fallback": "合成100块红石块"
     },
     "frame": "goal",
     "show_toast": true,
@@ -39,10 +41,6 @@
       }
     }
   },
-  "requirements": [
-    [
-      "craft_redstone_block_100"
-    ]
-  ],
+  "requirements": [["craft_redstone_block_100"]],
   "sends_telemetry_event": false
 }

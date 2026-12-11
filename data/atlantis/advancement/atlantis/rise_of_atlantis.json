@@ -4,10 +4,12 @@
       "id": "minecraft:heart_of_the_sea"
     },
     "title": {
-      "translate": "亚特兰蒂斯的崛起"
+      "translate": "advancements.atlantis.rise_of_atlantis.title",
+      "fallback": "亚特兰蒂斯的崛起"
     },
     "description": {
-      "translate": "用鹦鹉螺壳和海洋之心合成潮涌核心"
+      "translate": "advancements.atlantis.rise_of_atlantis.description",
+      "fallback": "用鹦鹉螺壳和海洋之心合成潮涌核心"
     },
     "frame": "task",
     "show_toast": true,
@@ -21,18 +23,12 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:conduit"
-            ]
+            "items": ["minecraft:conduit"]
           }
         ]
       }
     }
   },
-  "requirements": [
-    [
-      "conduit"
-    ]
-  ],
+  "requirements": [["conduit"]],
   "sends_telemetry_event": false
 }

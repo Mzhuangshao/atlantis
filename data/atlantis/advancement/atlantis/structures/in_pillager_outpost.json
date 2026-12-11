@@ -4,10 +4,12 @@
       "id": "minecraft:crossbow"
     },
     "title": {
-      "translate": "你也有今天"
+      "translate": "advancements.atlantis.structures.in_pillager_outpost.title",
+      "fallback": "你也有今天"
     },
     "description": {
-      "translate": "找到水下掠夺者哨塔"
+      "translate": "advancements.atlantis.structures.in_pillager_outpost.description",
+      "fallback": "找到水下掠夺者哨塔"
     },
     "frame": "task",
     "show_toast": false,

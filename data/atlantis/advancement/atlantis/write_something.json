@@ -4,10 +4,12 @@
       "id": "minecraft:writable_book"
     },
     "title": {
-      "translate": "开始的开始"
+      "translate": "advancements.atlantis.write_something.title",
+      "fallback": "开始的开始"
     },
     "description": {
-      "translate": "用它写点东西吧"
+      "translate": "advancements.atlantis.write_something.description",
+      "fallback": "用它写点东西吧"
     },
     "frame": "task",
     "show_toast": true,
@@ -21,9 +23,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:writable_book"
-            ]
+            "items": ["minecraft:writable_book"]
           }
         ]
       }

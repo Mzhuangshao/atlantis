@@ -4,10 +4,12 @@
       "id": "minecraft:lapis_block"
     },
     "title": {
-      "translate": "妈祖在哪儿？"
+      "translate": "advancements.atlantis.leagues_under_the_seas_pro_max.title",
+      "fallback": "妈祖在哪儿？"
     },
     "description": {
-      "translate": "在水下游泳累计1000万格"
+      "translate": "advancements.atlantis.leagues_under_the_seas_pro_max.description",
+      "fallback": "在水下游泳累计1000万格"
     },
     "frame": "challenge",
     "show_toast": true,

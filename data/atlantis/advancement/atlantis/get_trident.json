@@ -4,35 +4,31 @@
       "id": "minecraft:trident"
     },
     "title": {
-      "translate": "我也是波塞冬？"
+      "translate": "advancements.atlantis.get_trident.title",
+      "fallback": "我也是波塞冬？"
     },
     "description": {
-      "translate": "从溺尸手中夺得三叉戟"
+      "translate": "advancements.atlantis.get_trident.description",
+      "fallback": "从溺尸手中夺得三叉戟"
     },
     "frame": "task",
     "show_toast": true,
     "announce_to_chat": true,
     "hidden": false
   },
-  "parent": "atlantis:atlantis/killed_the_seas",
+  "parent": "atlantis:atlantis/slay_the_ocean",
   "criteria": {
     "trident": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:trident"
-            ]
+            "items": ["minecraft:trident"]
           }
         ]
       }
     }
   },
-  "requirements": [
-    [
-      "trident"
-    ]
-  ],
+  "requirements": [["trident"]],
   "sends_telemetry_event": false
 }

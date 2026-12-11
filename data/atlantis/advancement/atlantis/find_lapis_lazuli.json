@@ -4,10 +4,12 @@
       "id": "minecraft:lapis_lazuli"
     },
     "title": {
-      "translate": "获得青金石"
+      "translate": "advancements.atlantis.find_lapis_lazuli.title",
+      "fallback": "深海之蓝"
     },
     "description": {
-      "translate": ""
+      "translate": "advancements.atlantis.find_lapis_lazuli.description",
+      "fallback": "获得青金石"
     },
     "frame": "task",
     "show_toast": true,
@@ -21,18 +23,12 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:lapis_lazuli"
-            ]
+            "items": ["minecraft:lapis_lazuli"]
           }
         ]
       }
     }
   },
-  "requirements": [
-    [
-      "lapis_lazuli"
-    ]
-  ],
+  "requirements": [["lapis_lazuli"]],
   "sends_telemetry_event": false
 }

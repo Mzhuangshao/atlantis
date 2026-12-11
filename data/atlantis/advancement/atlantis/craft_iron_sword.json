@@ -4,10 +4,12 @@
       "id": "minecraft:iron_sword"
     },
     "title": {
-      "translate": "性价比之选"
+      "translate": "advancements.atlantis.craft_iron_sword.title",
+      "fallback": "性价比之选"
     },
     "description": {
-      "translate": "合成一把铁剑"
+      "translate": "advancements.atlantis.craft_iron_sword.description",
+      "fallback": "合成一把铁剑"
     },
     "frame": "task",
     "show_toast": true,
@@ -21,18 +23,12 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:iron_sword"
-            ]
+            "items": ["minecraft:iron_sword"]
           }
         ]
       }
     }
   },
-  "requirements": [
-    [
-      "iron_sword"
-    ]
-  ],
+  "requirements": [["iron_sword"]],
   "sends_telemetry_event": false
 }

@@ -4,10 +4,12 @@
       "id": "minecraft:quartz_block"
     },
     "title": {
-      "translate": "累计放置十组石英块"
+      "translate": "advancements.atlantis.place_quartz_block_640.title",
+      "fallback": "水下帕特农"
     },
     "description": {
-      "translate": ""
+      "translate": "advancements.atlantis.place_quartz_block_640.description",
+      "fallback": "累计放置十组石英块"
     },
     "frame": "goal",
     "show_toast": true,

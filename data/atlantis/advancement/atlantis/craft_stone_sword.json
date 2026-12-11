@@ -4,10 +4,12 @@
       "id": "minecraft:stone_sword"
     },
     "title": {
-      "translate": "石器那会用不着这玩意吧！"
+      "translate": "advancements.atlantis.craft_stone_sword.title",
+      "fallback": "石器那会用不着这玩意吧！"
     },
     "description": {
-      "translate": "合成一把石剑"
+      "translate": "advancements.atlantis.craft_stone_sword.description",
+      "fallback": "合成一把石剑"
     },
     "frame": "task",
     "show_toast": true,
@@ -21,18 +23,12 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:stone_sword"
-            ]
+            "items": ["minecraft:stone_sword"]
           }
         ]
       }
     }
   },
-  "requirements": [
-    [
-      "stone_sword"
-    ]
-  ],
+  "requirements": [["stone_sword"]],
   "sends_telemetry_event": false
 }

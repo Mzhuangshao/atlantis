@@ -4,10 +4,12 @@
       "id": "minecraft:nether_quartz_ore"
     },
     "title": {
-      "translate": "累计挖掘九组下界石英矿石"
+      "translate": "advancements.atlantis.mine_nether_quartz_ore_576.title",
+      "fallback": "地狱采石场"
     },
     "description": {
-      "translate": ""
+      "translate": "advancements.atlantis.mine_nether_quartz_ore_576.description",
+      "fallback": "累计挖掘九组下界石英矿石"
     },
     "frame": "task",
     "show_toast": true,

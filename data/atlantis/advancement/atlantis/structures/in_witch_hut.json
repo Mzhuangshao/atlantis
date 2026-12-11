@@ -4,10 +4,12 @@
       "id": "minecraft:cauldron"
     },
     "title": {
-      "translate": "地心冒险…？"
+      "translate": "advancements.atlantis.structures.in_witch_hut.title",
+      "fallback": "地心冒险…？"
     },
     "description": {
-      "translate": "找到沼泽小屋"
+      "translate": "advancements.atlantis.structures.in_witch_hut.description",
+      "fallback": "找到沼泽小屋"
     },
     "frame": "task",
     "show_toast": true,

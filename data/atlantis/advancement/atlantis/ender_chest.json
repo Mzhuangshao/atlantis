@@ -4,10 +4,12 @@
       "id": "minecraft:ender_chest"
     },
     "title": {
-      "translate": "跨维度运输装置"
+      "translate": "advancements.atlantis.ender_chest.title",
+      "fallback": "跨维度运输装置"
     },
     "description": {
-      "translate": "合成一个末影箱"
+      "translate": "advancements.atlantis.ender_chest.description",
+      "fallback": "合成一个末影箱"
     },
     "frame": "task",
     "show_toast": true,
@@ -39,10 +41,6 @@
       }
     }
   },
-  "requirements": [
-    [
-      "ender_chest"
-    ]
-  ],
+  "requirements": [["ender_chest"]],
   "sends_telemetry_event": false
 }

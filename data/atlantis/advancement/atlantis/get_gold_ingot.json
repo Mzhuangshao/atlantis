@@ -4,10 +4,12 @@
       "id": "minecraft:gold_ingot"
     },
     "title": {
-      "translate": "获得金锭"
+      "translate": "advancements.atlantis.get_gold_ingot.title",
+      "fallback": "第一桶金"
     },
     "description": {
-      "translate": ""
+      "translate": "advancements.atlantis.get_gold_ingot.description",
+      "fallback": "获得金锭"
     },
     "frame": "task",
     "show_toast": true,
@@ -21,18 +23,12 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:gold_ingot"
-            ]
+            "items": ["minecraft:gold_ingot"]
           }
         ]
       }
     }
   },
-  "requirements": [
-    [
-      "gold_ingot"
-    ]
-  ],
+  "requirements": [["gold_ingot"]],
   "sends_telemetry_event": false
 }

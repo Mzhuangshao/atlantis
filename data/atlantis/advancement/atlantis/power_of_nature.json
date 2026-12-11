@@ -4,10 +4,12 @@
       "id": "minecraft:oak_sapling"
     },
     "title": {
-      "translate": "大自然的力量"
+      "translate": "advancements.atlantis.power_of_nature.title",
+      "fallback": "大自然的力量"
     },
     "description": {
-      "translate": "与游商交易获得树苗——或者拿起小屋的盆栽？"
+      "translate": "advancements.atlantis.power_of_nature.description",
+      "fallback": "与游商交易获得树苗——或者拿起小屋的盆栽？"
     },
     "frame": "task",
     "show_toast": true,
@@ -27,10 +29,6 @@
       }
     }
   },
-  "requirements": [
-    [
-      "saplings"
-    ]
-  ],
+  "requirements": [["saplings"]],
   "sends_telemetry_event": false
 }

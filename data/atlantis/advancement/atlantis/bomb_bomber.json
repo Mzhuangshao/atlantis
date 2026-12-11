@@ -4,17 +4,19 @@
       "id": "minecraft:tnt"
     },
     "title": {
-      "translate": "易燃易爆"
+      "translate": "advancements.atlantis.bomb_bomber.title",
+      "fallback": "易燃易爆"
     },
     "description": {
-      "translate": "累计合成四组TNT"
+      "translate": "advancements.atlantis.bomb_bomber.description",
+      "fallback": "累计合成四组TNT"
     },
     "frame": "task",
     "show_toast": true,
     "announce_to_chat": true,
     "hidden": false
   },
-  "parent": "atlantis:atlantis/redstone_candlelight",
+  "parent": "atlantis:atlantis/redstone_votive_lamp",
   "criteria": {
     "tnt": {
       "trigger": "minecraft:inventory_changed",

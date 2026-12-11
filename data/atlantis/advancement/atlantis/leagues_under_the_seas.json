@@ -4,10 +4,12 @@
       "id": "minecraft:lapis_block"
     },
     "title": {
-      "translate": "海底两万米"
+      "translate": "advancements.atlantis.leagues_under_the_seas.title",
+      "fallback": "海底两万米"
     },
     "description": {
-      "translate": "在水下游泳累计2万格"
+      "translate": "advancements.atlantis.leagues_under_the_seas.description",
+      "fallback": "在水下游泳累计2万格"
     },
     "frame": "task",
     "show_toast": true,

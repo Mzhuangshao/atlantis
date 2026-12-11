@@ -4,10 +4,12 @@
       "id": "minecraft:campfire"
     },
     "title": {
-      "translate": "水寒火暖"
+      "translate": "advancements.atlantis.campfire_in_water.title",
+      "fallback": "水寒火暖"
     },
     "description": {
-      "translate": "来煎人寿——在水下放置一个篝火"
+      "translate": "advancements.atlantis.campfire_in_water.description",
+      "fallback": "来煎人寿——在水下放置一个篝火"
     },
     "frame": "task",
     "show_toast": true,

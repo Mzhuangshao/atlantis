@@ -1,13 +1,15 @@
 {
   "display": {
     "icon": {
-      "id": "minecraft:sugar"
+      "id": "minecraft:paper"
     },
     "title": {
-      "translate": "甜蜜时刻"
+      "translate": "advancements.atlantis.dawn_of_paper.title",
+      "fallback": "文明的载体——原型机"
     },
     "description": {
-      "translate": "用甘蔗合成一些糖"
+      "translate": "advancements.atlantis.dawn_of_paper.description",
+      "fallback": "合成一些纸"
     },
     "frame": "task",
     "show_toast": true,
@@ -16,13 +18,13 @@
   },
   "parent": "atlantis:atlantis/sugar_cane",
   "criteria": {
-    "sugar": {
+    "paper": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
         "items": [
           {
             "items": [
-              "minecraft:sugar"
+              "minecraft:paper"
             ]
           }
         ]

@@ -4,10 +4,12 @@
       "id": "minecraft:copper_block"
     },
     "title": {
-      "translate": "青铜时代"
+      "translate": "advancements.atlantis.craft_copper_block_64.title",
+      "fallback": "青铜时代"
     },
     "description": {
-      "translate": "集齐一组铜块"
+      "translate": "advancements.atlantis.craft_copper_block_64.description",
+      "fallback": "集齐一组铜块"
     },
     "frame": "goal",
     "show_toast": true,
@@ -21,9 +23,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:copper_block"
-            ],
+            "items": ["minecraft:copper_block"],
             "count": {
               "min": 64
             }
@@ -32,10 +32,6 @@
       }
     }
   },
-  "requirements": [
-    [
-      "craft_copper_block_64"
-    ]
-  ],
+  "requirements": [["craft_copper_block_64"]],
   "sends_telemetry_event": false
 }

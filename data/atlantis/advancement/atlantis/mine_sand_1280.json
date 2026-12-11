@@ -4,10 +4,12 @@
       "id": "minecraft:sand"
     },
     "title": {
-      "translate": "采沙场"
+      "translate": "advancements.atlantis.mine_sand_1280.title",
+      "fallback": "到处都是沙子"
     },
     "description": {
-      "translate": "累计挖掘二十组沙子"
+      "translate": "advancements.atlantis.mine_sand_1280.description",
+      "fallback": "累计挖掘二十组沙子"
     },
     "frame": "task",
     "show_toast": true,

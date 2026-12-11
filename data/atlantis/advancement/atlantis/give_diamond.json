@@ -4,10 +4,12 @@
       "id": "minecraft:diamond"
     },
     "title": {
-      "translate": "给你钻石！"
+      "translate": "advancements.atlantis.give_diamond.title",
+      "fallback": "给你钻石！"
     },
     "description": {
-      "translate": "向僵尸分享你的钻石"
+      "translate": "advancements.atlantis.give_diamond.description",
+      "fallback": "向僵尸分享你的钻石"
     },
     "frame": "goal",
     "show_toast": true,
@@ -27,9 +29,7 @@
           "type": "minecraft:entity_properties"
         },
         "item": {
-          "items": [
-            "minecraft:diamond"
-          ]
+          "items": ["minecraft:diamond"]
         }
       }
     },
@@ -44,9 +44,7 @@
           "type": "minecraft:entity_properties"
         },
         "item": {
-          "items": [
-            "minecraft:diamond"
-          ]
+          "items": ["minecraft:diamond"]
         }
       }
     },
@@ -61,9 +59,7 @@
           "type": "minecraft:entity_properties"
         },
         "item": {
-          "items": [
-            "minecraft:diamond"
-          ]
+          "items": ["minecraft:diamond"]
         }
       }
     }

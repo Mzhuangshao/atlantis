@@ -4,10 +4,12 @@
       "id": "minecraft:glass"
     },
     "title": {
-      "translate": "累计制作十组玻璃"
+      "translate": "advancements.atlantis.craft_glass_640.title",
+      "fallback": "玻璃工"
     },
     "description": {
-      "text": ""
+      "translate": "advancements.atlantis.craft_glass_640.description",
+      "fallback": "累计制作十组玻璃"
     },
     "frame": "task",
     "show_toast": true,

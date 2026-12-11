@@ -4,10 +4,12 @@
       "id": "minecraft:sand"
     },
     "title": {
-      "translate": "累计挖掘九组沙子"
+      "translate": "advancements.atlantis.mine_sand_576.title",
+      "fallback": "我讨厌沙子"
     },
     "description": {
-      "translate": ""
+      "translate": "advancements.atlantis.mine_sand_576.description",
+      "fallback": "累计挖掘九组沙子"
     },
     "frame": "task",
     "show_toast": true,

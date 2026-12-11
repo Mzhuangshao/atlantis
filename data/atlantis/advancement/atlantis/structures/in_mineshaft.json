@@ -4,10 +4,12 @@
       "id": "minecraft:rail"
     },
     "title": {
-      "translate": "这么热的天就这点冰？"
+      "translate": "advancements.atlantis.structures.in_mineshaft.title",
+      "fallback": "这么热的天就这点冰？"
     },
     "description": {
-      "translate": "找到废弃矿井"
+      "translate": "advancements.atlantis.structures.in_mineshaft.description",
+      "fallback": "找到废弃矿井"
     },
     "frame": "task",
     "show_toast": false,

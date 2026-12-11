@@ -4,10 +4,12 @@
       "id": "minecraft:feather"
     },
     "title": {
-      "translate": "等风"
+      "translate": "advancements.atlantis.in_icy_wind_waiting.title",
+      "fallback": "等风"
     },
     "description": {
-      "translate": "拂过海面冰冷的风"
+      "translate": "advancements.atlantis.in_icy_wind_waiting.description",
+      "fallback": "拂过海面冰冷的风"
     },
     "frame": "goal",
     "show_toast": false,
@@ -21,9 +23,7 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:heart_of_the_sea"
-            ]
+            "items": ["minecraft:heart_of_the_sea"]
           }
         ]
       }

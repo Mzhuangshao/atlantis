@@ -1,22 +1,24 @@
 {
   "display": {
     "icon": {
-      "id": "minecraft:glow_ink_sac"
+      "id": "minecraft:drowned_spawn_egg"
     },
     "title": {
-      "translate": "亮闪闪的！"
+      "translate": "advancements.atlantis.slay_the_ocean.title",
+      "fallback": "杀死大海"
     },
     "description": {
-      "translate": "累计干掉50只荧光鱿鱼"
+      "translate": "advancements.atlantis.slay_the_ocean.description",
+      "fallback": "大群，需要进化——累计干掉100只溺尸"
     },
-    "frame": "task",
+    "frame": "goal",
     "show_toast": true,
     "announce_to_chat": true,
     "hidden": false
   },
-  "parent": "atlantis:atlantis/be_careful_of_those_squid",
+  "parent": "atlantis:atlantis/killed_drowned",
   "criteria": {
-    "killed_glow_squid": {
+    "killed_the_seas": {
       "trigger": "minecraft:player_killed_entity",
       "conditions": {
         "player": {
@@ -26,9 +28,9 @@
               "stats": [
                 {
                   "type": "minecraft:killed",
-                  "stat": "minecraft:glow_squid",
+                  "stat": "minecraft:drowned",
                   "value": {
-                    "min": 50
+                    "min": 100
                   }
                 }
               ]
@@ -39,10 +41,6 @@
       }
     }
   },
-  "requirements": [
-    [
-      "killed_glow_squid"
-    ]
-  ],
+  "requirements": [["killed_the_seas"]],
   "sends_telemetry_event": false
 }

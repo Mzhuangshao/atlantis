@@ -4,10 +4,12 @@
       "id": "minecraft:cactus"
     },
     "title": {
-      "translate": "我们群主可以"
+      "translate": "advancements.atlantis.cactus.title",
+      "fallback": "我们群主可以"
     },
     "description": {
-      "translate": "与游商交易获得仙人掌——或者拿起小屋的盆栽？"
+      "translate": "advancements.atlantis.cactus.description",
+      "fallback": "与游商交易获得仙人掌——或者拿起小屋的盆栽？"
     },
     "frame": "task",
     "show_toast": true,
@@ -21,18 +23,12 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:cactus"
-            ]
+            "items": ["minecraft:cactus"]
           }
         ]
       }
     }
   },
-  "requirements": [
-    [
-      "cactus"
-    ]
-  ],
+  "requirements": [["cactus"]],
   "sends_telemetry_event": false
 }

@@ -4,10 +4,12 @@
       "id": "minecraft:raw_iron"
     },
     "title": {
-      "translate": "神说，先有铁"
+      "translate": "advancements.atlantis.find_raw_iron.title",
+      "fallback": "神说，先有铁"
     },
     "description": {
-      "translate": "获得粗铁"
+      "translate": "advancements.atlantis.find_raw_iron.description",
+      "fallback": "获得粗铁"
     },
     "frame": "task",
     "show_toast": true,
@@ -21,18 +23,12 @@
       "conditions": {
         "items": [
           {
-            "items": [
-              "minecraft:raw_iron"
-            ]
+            "items": ["minecraft:raw_iron"]
           }
         ]
       }
     }
   },
-  "requirements": [
-    [
-      "raw_iron"
-    ]
-  ],
+  "requirements": [["raw_iron"]],
   "sends_telemetry_event": false
 }

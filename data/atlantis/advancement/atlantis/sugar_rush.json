@@ -1,13 +1,15 @@
 {
   "display": {
     "icon": {
-      "id": "minecraft:paper"
+      "id": "minecraft:sugar"
     },
     "title": {
-      "translate": "用纸书写"
+      "translate": "advancements.atlantis.sugar_rush.title",
+      "fallback": "甜蜜冲刺"
     },
     "description": {
-      "translate": "合成一些纸"
+      "translate": "advancements.atlantis.sugar_rush.description",
+      "fallback": "用甘蔗合成一些糖"
     },
     "frame": "task",
     "show_toast": true,
@@ -16,13 +18,13 @@
   },
   "parent": "atlantis:atlantis/sugar_cane",
   "criteria": {
-    "paper": {
+    "sugar": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
         "items": [
           {
             "items": [
-              "minecraft:paper"
+              "minecraft:sugar"
             ]
           }
         ]

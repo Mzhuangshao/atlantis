@@ -4,10 +4,12 @@
       "id": "minecraft:enchanting_table"
     },
     "title": {
-      "translate": "用魔法打败魔法"
+      "translate": "advancements.atlantis.enchanting_table.title",
+      "fallback": "用魔法打败魔法"
     },
     "description": {
-      "translate": "合成一个附魔台"
+      "translate": "advancements.atlantis.enchanting_table.description",
+      "fallback": "合成一个附魔台"
     },
     "frame": "task",
     "show_toast": true,
@@ -39,10 +41,6 @@
       }
     }
   },
-  "requirements": [
-    [
-      "enchanting_table"
-    ]
-  ],
+  "requirements": [["enchanting_table"]],
   "sends_telemetry_event": false
 }

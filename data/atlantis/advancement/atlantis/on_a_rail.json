@@ -4,10 +4,12 @@
       "id": "minecraft:rail"
     },
     "title": {
-      "translate": "在铁路上"
+      "translate": "advancements.atlantis.on_a_rail.title",
+      "fallback": "在铁路上"
     },
     "description": {
-      "translate": "建造一座水下铁路，并坐在矿车上累计移动1km"
+      "translate": "advancements.atlantis.on_a_rail.description",
+      "fallback": "建造一座水下铁路，并坐在矿车上累计移动1km"
     },
     "frame": "goal",
     "show_toast": true,
