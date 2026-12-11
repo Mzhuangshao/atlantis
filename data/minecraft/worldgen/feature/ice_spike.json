@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:spike",
+  "can_place_on": {
+    "type": "minecraft:any_of",
+    "predicates": [
+      {
+        "type": "minecraft:matching_blocks",
+        "blocks": "minecraft:snow_block"
+      },
+      {
+        "type": "minecraft:matching_blocks",
+        "blocks": "minecraft:snow_block",
+        "offset": [
+          0,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  "can_replace": {
+    "type": "minecraft:any_of",
+    "predicates": [
+      {
+        "type": "minecraft:matching_block_tag",
+        "tag": "minecraft:ice_spike_replaceable"
+      },
+      {
+        "type": "minecraft:matching_blocks",
+        "blocks": "minecraft:water"
+      }
+    ]
+  },
+  "state": "minecraft:packed_ice"
+}
