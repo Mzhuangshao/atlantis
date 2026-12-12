@@ -19,7 +19,8 @@
               "function": "minecraft:set_lore",
               "lore": [
                 {
-                  "text": "动物圈地图",
+                  "translate":"animal_domes_map",
+                  "fallback": "动物圈地图",
                   "italic": false
                 }
               ],

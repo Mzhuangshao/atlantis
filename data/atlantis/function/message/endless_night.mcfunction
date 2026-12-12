@@ -1,1 +1,1 @@
-tellraw @a {"text":"\nAtlantis >>> ","color":"blue","extra":[{"text":"永夜模式","color":"dark_blue"},{"text":"启用","color":"green"}]}
+tellraw @a {"text":"\nAtlantis >>> ","color":"blue","extra":[{"translate":"message.atlantis.endless_night","fallback":"%s%s","with":[{"translate":"message.atlantis.endless_night.mode","fallback":"永夜模式","color":"dark_blue"},{"translate":"message.atlantis.endless_night.enabled","fallback":"启用","color":"green"}]}]}

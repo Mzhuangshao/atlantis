@@ -1,1 +1,1 @@
-tellraw @a {"text":"\nAtlantis >>> ","color":"blue","extra":[{"text":"流浪商人 ","color":"gold"},{"text":"已刷新","color":"green"}]}
+tellraw @a {"text":"\nAtlantis >>> ","color":"blue","extra":[{"translate":"message.atlantis.trader.spawn_success","fallback":"%s %s","with":[{"translate":"message.atlantis.trader.name","fallback":"流浪商人","color":"gold"},{"translate":"message.atlantis.trader.spawned","fallback":"已刷新","color":"green"}]}]}
