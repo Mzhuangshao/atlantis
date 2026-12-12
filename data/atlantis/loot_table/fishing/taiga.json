@@ -33,7 +33,7 @@
       "rolls": {
         "type": "minecraft:uniform",
         "min": 0,
-        "max": 2.5
+        "max": 3
       },
       "entries": [
         {
@@ -45,18 +45,16 @@
           "type": "minecraft:item",
           "name": "minecraft:bundle",
           "weight": 10,
-          "functions": [
-            {
-              "function": "minecraft:set_contents",
-              "component": "minecraft:bundle_contents",
-              "entries": [
-                {
-                  "type": "minecraft:loot_table",
-                  "value": "atlantis:fishing/nuggets"
-                }
-              ]
-            }
-          ]
+          "modifier": {
+            "type": "minecraft:set_contents",
+            "component": "minecraft:bundle_contents",
+            "entries": [
+              {
+                "type": "minecraft:loot_table",
+                "value": "atlantis:fishing/nuggets"
+              }
+            ]
+          }
         }
       ]
     }

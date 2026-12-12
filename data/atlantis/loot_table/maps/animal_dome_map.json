@@ -8,18 +8,18 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:map",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:exploration_map",
-              "destination": "atlantis:animal_dome",
-              "decoration": "target_x",
+              "type": "minecraft:exploration_map",
+              "destination": "#atlantis:animal_dome",
+              "decoration": "minecraft:target_x",
               "zoom": 1
             },
             {
-              "function": "minecraft:set_lore",
+              "type": "minecraft:set_lore",
               "lore": [
                 {
-                  "translate":"animal_domes_map",
+                  "translate": "animal_domes_map",
                   "fallback": "动物圈地图",
                   "italic": false
                 }

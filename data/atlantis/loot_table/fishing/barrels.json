@@ -7,13 +7,10 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:barrel",
-          "functions": [
-            {
-              "function": "minecraft:set_loot_table",
-              "type": "minecraft:barrel",
-              "name": "atlantis:fishing/ocean"
-            }
-          ],
+          "modifier": {
+            "type": "minecraft:set_loot_table",
+            "loot_table_id": "atlantis:fishing/ocean"
+          },
           "condition": {
             "terms": [
               {
@@ -29,13 +26,10 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:barrel",
-          "functions": [
-            {
-              "function": "minecraft:set_loot_table",
-              "type": "minecraft:barrel",
-              "name": "atlantis:fishing/taiga"
-            }
-          ],
+          "modifier": {
+            "type": "minecraft:set_loot_table",
+            "loot_table_id": "atlantis:fishing/taiga"
+          },
           "condition": {
             "terms": [
               {
@@ -51,13 +45,10 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:barrel",
-          "functions": [
-            {
-              "function": "minecraft:set_loot_table",
-              "type": "minecraft:barrel",
-              "name": "atlantis:fishing/jungle"
-            }
-          ],
+          "modifier": {
+            "type": "minecraft:set_loot_table",
+            "loot_table_id": "atlantis:fishing/jungle"
+          },
           "condition": {
             "terms": [
               {
@@ -73,13 +64,10 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:barrel",
-          "functions": [
-            {
-              "function": "minecraft:set_loot_table",
-              "type": "minecraft:barrel",
-              "name": "atlantis:fishing/sunflower_plains"
-            }
-          ],
+          "modifier": {
+            "type": "minecraft:set_loot_table",
+            "loot_table_id": "atlantis:fishing/sunflower_plains"
+          },
           "condition": {
             "terms": [
               {
@@ -97,13 +85,10 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:barrel",
-          "functions": [
-            {
-              "function": "minecraft:set_loot_table",
-              "type": "minecraft:barrel",
-              "name": "atlantis:fishing/flower_forest"
-            }
-          ],
+          "modifier": {
+            "type": "minecraft:set_loot_table",
+            "loot_table_id": "atlantis:fishing/flower_forest"
+          },
           "condition": {
             "terms": [
               {
@@ -121,24 +106,18 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:barrel",
-          "functions": [
-            {
-              "function": "minecraft:set_loot_table",
-              "type": "minecraft:barrel",
-              "name": "atlantis:fishing/map"
-            }
-          ]
+          "modifier": {
+            "type": "minecraft:set_loot_table",
+            "loot_table_id": "atlantis:fishing/map"
+          }
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:barrel",
-          "functions": [
-            {
-              "function": "minecraft:set_loot_table",
-              "type": "minecraft:barrel",
-              "name": "atlantis:fishing/misc"
-            }
-          ]
+          "modifier": {
+            "type": "minecraft:set_loot_table",
+            "loot_table_id": "atlantis:fishing/misc"
+          }
         }
       ],
       "rolls": 1
