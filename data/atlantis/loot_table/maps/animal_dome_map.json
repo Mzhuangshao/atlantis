@@ -7,7 +7,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:map",
+          "name": "minecraft:filled_map",
           "modifier": [
             {
               "type": "minecraft:exploration_map",
