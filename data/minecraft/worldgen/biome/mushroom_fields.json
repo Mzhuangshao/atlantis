@@ -1,50 +1,45 @@
 {
   "attributes": {
+    "minecraft:gameplay/can_pillager_patrol_spawn": false,
+    "minecraft:gameplay/increased_fire_burnout": true,
     "minecraft:gameplay/natural_mob_spawns": {
-      "modifier": "overlay",
       "argument": {
         "spawn_costs": {},
         "spawns_by_category": {
           "ambient": [
             {
               "type": "minecraft:bat",
-              "weight": 10,
-              "count": 8
+              "count": 8,
+              "weight": 10
             }
           ],
-          "axolotls": [],
           "creature": [
             {
               "type": "minecraft:mooshroom",
-              "weight": 8,
               "count": {
                 "type": "minecraft:uniform",
-                "min_inclusive": 4,
-                "max_inclusive": 8
-              }
+                "max_inclusive": 8,
+                "min_inclusive": 4
+              },
+              "weight": 8
             }
           ],
-          "misc": [],
-          "monster": [],
           "underground_water_creature": [
             {
               "type": "minecraft:glow_squid",
-              "weight": 10,
               "count": {
                 "type": "minecraft:uniform",
-                "min_inclusive": 4,
-                "max_inclusive": 6
-              }
+                "max_inclusive": 6,
+                "min_inclusive": 4
+              },
+              "weight": 10
             }
-          ],
-          "water_ambient": [],
-          "water_creature": []
+          ]
         }
-      }
+      },
+      "modifier": "overlay"
     },
-    "minecraft:visual/sky_color": "#77a8ff",
-    "minecraft:visual/fog_color": "#c0d8ff",
-    "minecraft:visual/water_fog_color": "#050533"
+    "minecraft:visual/sky_color": "#77a8ff"
   },
   "carvers": [
     "minecraft:cave",
@@ -90,6 +85,7 @@
       "minecraft:ore_redstone",
       "minecraft:ore_redstone_lower",
       "minecraft:ore_diamond",
+      "minecraft:ore_diamond_medium",
       "minecraft:ore_diamond_large",
       "minecraft:ore_diamond_buried",
       "minecraft:ore_lapis",
@@ -110,7 +106,6 @@
       "atlantis:mushroom_island_vegetation",
       "minecraft:brown_mushroom_taiga",
       "minecraft:red_mushroom_taiga",
-      "minecraft:patch_pumpkin",
       "minecraft:patch_sugar_cane"
     ],
     [
