@@ -19,7 +19,7 @@
               "type": "minecraft:set_lore",
               "lore": [
                 {
-                  "translate": "animal_domes_map",
+                  "translate": "item.atlantis.animal_domes_map",
                   "fallback": "动物圈地图",
                   "italic": false
                 }
